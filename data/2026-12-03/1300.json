@@ -1,0 +1,1933 @@
+{
+  "collected_at": "2026-12-03T12:34:31.803913+09:00",
+  "collected_at_kst": "2026-12-03 12:34:31",
+  "press_count": 35,
+  "presses": {
+    "국민일보": {
+      "oid": "005",
+      "url": "https://media.naver.com/press/005",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "김건희 ‘매관매직’ 징역 5년 확정…바쉐론 시계 무죄",
+          "url": "https://n.news.naver.com/article/005/0001889014",
+          "oid": "005",
+          "aid": "0001889014"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[단독] ‘갑질 논란’ DL이앤씨, 이번엔 “대량 퇴사 압박” 수십명 집단 사직서",
+          "url": "https://n.news.naver.com/article/005/0001889028",
+          "oid": "005",
+          "aid": "0001889028"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "택배기사 차림으로 교내 침입…세종 중학교 흉기범 ‘계획범행’",
+          "url": "https://n.news.naver.com/article/005/0001889007",
+          "oid": "005",
+          "aid": "0001889007"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "‘단계적 정년연장’ 통과땐… 68년생부터 재고용, 73년생은 정년 65세",
+          "url": "https://n.news.naver.com/article/005/0001888919",
+          "oid": "005",
+          "aid": "0001888919"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "[속보] 靑 “북중 교류, 한반도 평화안정 기여하는 방향이길…中 역할 기대”",
+          "url": "https://n.news.naver.com/article/005/0001889029",
+          "oid": "005",
+          "aid": "0001889029"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "‘민원 3.6배’에 칼 빼든 서울시…도심 마라톤 14개→8개",
+          "url": "https://n.news.naver.com/article/005/0001889017",
+          "oid": "005",
+          "aid": "0001889017"
+        }
+      ],
+      "count": 6
+    },
+    "동아일보": {
+      "oid": "020",
+      "url": "https://media.naver.com/press/020",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보]김성태 ‘李 위한 제3자 뇌물’ 혐의도 재판 받는다",
+          "url": "https://n.news.naver.com/article/020/0003767177",
+          "oid": "020",
+          "aid": "0003767177"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "與 ‘69년생부터 정년 단계적 연장, 73년생 65세 보장’ 오늘 발의",
+          "url": "https://n.news.naver.com/article/020/0003767041",
+          "oid": "020",
+          "aid": "0003767041"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "다른 조직 빈소 갔다가…광주 장례식장서 조폭 10여명 집단 폭행",
+          "url": "https://n.news.naver.com/article/020/0003767128",
+          "oid": "020",
+          "aid": "0003767128"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "올해 가구당 평균 순자산 5억…상위 10%에 자산 47% 집중",
+          "url": "https://n.news.naver.com/article/020/0003767175",
+          "oid": "020",
+          "aid": "0003767175"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "점심때 손님 몰리자 가게 문닫은 알바생…“사장 쉬는 날 이럴수가”",
+          "url": "https://n.news.naver.com/article/020/0003767133",
+          "oid": "020",
+          "aid": "0003767133"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "대법, 김건희 ‘매관매직’ 징역 5년 확정…형량 총 9년 됐다",
+          "url": "https://n.news.naver.com/article/020/0003767165",
+          "oid": "020",
+          "aid": "0003767165"
+        }
+      ],
+      "count": 6
+    },
+    "문화일보": {
+      "oid": "021",
+      "url": "https://media.naver.com/press/021",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "대형 로펌 대표 변호사, 삼성전자 자회사 반도체 기술 유출 가담",
+          "url": "https://n.news.naver.com/article/021/0002837411",
+          "oid": "021",
+          "aid": "0002837411"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[속보] ‘12·3 비상계엄’ 2년된 날…김건희 매관매직 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/021/0002837371",
+          "oid": "021",
+          "aid": "0002837371"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "“유시민, 뭔가에 긁힌 것 같다…거의 70 되니까 눈빛 무서워져” 송영길의 말",
+          "url": "https://n.news.naver.com/article/021/0002837315",
+          "oid": "021",
+          "aid": "0002837315"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "‘8일째 연락 끊긴 남편 집에 지인 보냈더니’…굶어죽은 아들[아하미국]",
+          "url": "https://n.news.naver.com/article/021/0002837267",
+          "oid": "021",
+          "aid": "0002837267"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "“엄마 잡아가지마”…주차 위반했다고 딸 앞서 엄마 체포한 美경찰에 여론 들끌어",
+          "url": "https://n.news.naver.com/article/021/0002837268",
+          "oid": "021",
+          "aid": "0002837268"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "[속보]국민 47.6% “한동훈 복당 반대”…국힘 지지층선 찬반 팽팽-미디어토마토",
+          "url": "https://n.news.naver.com/article/021/0002837263",
+          "oid": "021",
+          "aid": "0002837263"
+        }
+      ],
+      "count": 6
+    },
+    "세계일보": {
+      "oid": "022",
+      "url": "https://media.naver.com/press/022",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[단독] 국제법관협회 회장단 “조희대 대법원장 탄핵 추진, 즉각 중단해야”",
+          "url": "https://n.news.naver.com/article/022/0004180121",
+          "oid": "022",
+          "aid": "0004180121"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[단독] “공범 이름 알렸다” 감형 주장했지만...100억원 로맨스스캠 조직원, 항소심서도 실형",
+          "url": "https://n.news.naver.com/article/022/0004180105",
+          "oid": "022",
+          "aid": "0004180105"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "찬 곳에 넣었는데 우유는 쉬고 기름은 쩐다, 식재료가 상하는 진짜 이유",
+          "url": "https://n.news.naver.com/article/022/0004180118",
+          "oid": "022",
+          "aid": "0004180118"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "일흔에 시작한 이야기할머니의 삶…책으로 펴내다",
+          "url": "https://n.news.naver.com/article/022/0004180142",
+          "oid": "022",
+          "aid": "0004180142"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "1120만원 순금 열 돈, 열 달 새 587만원…원금 47.6% 날린 이유 [숫자 뒤의 진실]",
+          "url": "https://n.news.naver.com/article/022/0004180026",
+          "oid": "022",
+          "aid": "0004180026"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "콜라 하루 5캔 마신 버핏…96세까지 산 비결은 따로 있었다",
+          "url": "https://n.news.naver.com/article/022/0004180025",
+          "oid": "022",
+          "aid": "0004180025"
+        }
+      ],
+      "count": 6
+    },
+    "조선일보": {
+      "oid": "023",
+      "url": "https://media.naver.com/press/023",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "’12·3 비상계엄' 2년 되는 날… 김건희 매관매직 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/023/0004013229",
+          "oid": "023",
+          "aid": "0004013229"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "대법 “김성태 대북송금 뇌물 추가 기소는 적법”… 1심서 다시 재판",
+          "url": "https://n.news.naver.com/article/023/0004013238",
+          "oid": "023",
+          "aid": "0004013238"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
+          "url": "https://n.news.naver.com/article/023/0004013159",
+          "oid": "023",
+          "aid": "0004013159"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "李, 김민석·정청래 불렀다... 민주당 4선 의원 7일 청와대 만찬",
+          "url": "https://n.news.naver.com/article/023/0004013217",
+          "oid": "023",
+          "aid": "0004013217"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "올가을 역대 다섯 번째로 더웠다… 최근 3년 모두 5위 안",
+          "url": "https://n.news.naver.com/article/023/0004013220",
+          "oid": "023",
+          "aid": "0004013220"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "김정은, 시진핑이 찾았던 中 톈진 인형 가게까지 방문… “중국 활용한 경제 개방 모색”",
+          "url": "https://n.news.naver.com/article/023/0004013201",
+          "oid": "023",
+          "aid": "0004013201"
+        }
+      ],
+      "count": 6
+    },
+    "중앙일보": {
+      "oid": "025",
+      "url": "https://media.naver.com/press/025",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "“생뚱 맞다” 벌써 논란 터졌다…61억짜리 ‘산속 수족관’ 짓겠단 이곳",
+          "url": "https://n.news.naver.com/article/025/0003569773",
+          "oid": "025",
+          "aid": "0003569773"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김건희 ‘매관매직’ 혐의 징역 5년 확정…‘바쉐론 시계’는 무죄",
+          "url": "https://n.news.naver.com/article/025/0003569857",
+          "oid": "025",
+          "aid": "0003569857"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "여교사 머리채 잡고 칠판에 ‘쾅쾅’…수업 중 남학생이 충격 폭행",
+          "url": "https://n.news.naver.com/article/025/0003569795",
+          "oid": "025",
+          "aid": "0003569795"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "“말기암, 이 근육이 살렸다” 평생 러닝했던 의사의 후회",
+          "url": "https://n.news.naver.com/article/025/0003568669",
+          "oid": "025",
+          "aid": "0003568669"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "“오늘 무슨 요일입니까” 1100만뷰 터진 37세 美정치인 질문",
+          "url": "https://n.news.naver.com/article/025/0003569765",
+          "oid": "025",
+          "aid": "0003569765"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "[속보] 대법, 김성태 ‘대북송금 뇌물’ 공소기각 파기 확정…1심 다시",
+          "url": "https://n.news.naver.com/article/025/0003569848",
+          "oid": "025",
+          "aid": "0003569848"
+        }
+      ],
+      "count": 6
+    },
+    "한겨레": {
+      "oid": "028",
+      "url": "https://media.naver.com/press/028",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] 대법, 김건희 ‘매관매직’ 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/028/0002835185",
+          "oid": "028",
+          "aid": "0002835185"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "‘응원봉’ 목소리 잊었나…정쟁·내분에 가려 민생 의제 실종",
+          "url": "https://n.news.naver.com/article/028/0002835132",
+          "oid": "028",
+          "aid": "0002835132"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "청와대 “중국, 줄 수 있는 것과 없는 것 나눠 대응”…북-중 밀착 한계 지적",
+          "url": "https://n.news.naver.com/article/028/0002835196",
+          "oid": "028",
+          "aid": "0002835196"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "이 대통령 “국민이 육탄으로 친위쿠데타 저지…분골쇄신하겠다”",
+          "url": "https://n.news.naver.com/article/028/0002835159",
+          "oid": "028",
+          "aid": "0002835159"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "장동혁 “국민 주권의 날?…진짜 내란 벌이는 자 누구냐”",
+          "url": "https://n.news.naver.com/article/028/0002835184",
+          "oid": "028",
+          "aid": "0002835184"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "인권위 “윤석열 방어권 권고 중대 과오”…22개월 만에 대국민 사과",
+          "url": "https://n.news.naver.com/article/028/0002835191",
+          "oid": "028",
+          "aid": "0002835191"
+        }
+      ],
+      "count": 6
+    },
+    "경향신문": {
+      "oid": "032",
+      "url": "https://media.naver.com/press/032",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아니다”···다시 1심 재판으로",
+          "url": "https://n.news.naver.com/article/032/0003486753",
+          "oid": "032",
+          "aid": "0003486753"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[속보]“택배원 차림으로 학교 침입”···세종 중학교 흉기난동범, 소지품서 흉기 추가 발견",
+          "url": "https://n.news.naver.com/article/032/0003486749",
+          "oid": "032",
+          "aid": "0003486749"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[속보]청와대 “중국, 북한 핵보유국 지위 인정한 적 없어…‘묵인’ 해석 가능성엔 문제제기”",
+          "url": "https://n.news.naver.com/article/032/0003486762",
+          "oid": "032",
+          "aid": "0003486762"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "퇴근길 지하철 5호선서 승객간 난투극 발생···“시끄러우니 내려서 통화 좀” “너 몇살이야”",
+          "url": "https://n.news.naver.com/article/032/0003486652",
+          "oid": "032",
+          "aid": "0003486652"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "현대차 ‘더 뉴 싼타페’ 첫 공개…‘H-엣지 라이팅’으로 인상 바꿨다",
+          "url": "https://n.news.naver.com/article/032/0003486718",
+          "oid": "032",
+          "aid": "0003486718"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "“욕했을 뿐인데” FBI 요청에 한국 경찰 출동···AI에 속마음 말했다가 벌어진 일 [이윤정 기자의 소소월드]",
+          "url": "https://n.news.naver.com/article/032/0003486730",
+          "oid": "032",
+          "aid": "0003486730"
+        }
+      ],
+      "count": 6
+    },
+    "서울신문": {
+      "oid": "081",
+      "url": "https://media.naver.com/press/081",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보]김건희 ‘매관매직’ 징역 5년 확정…대법, 상고 기각",
+          "url": "https://n.news.naver.com/article/081/0003705663",
+          "oid": "081",
+          "aid": "0003705663"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]",
+          "url": "https://n.news.naver.com/article/081/0003705657",
+          "oid": "081",
+          "aid": "0003705657"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "남친 믿고 퇴사했는데…이혼 예능 보더니 ‘결혼 보류’ 어쩌나 [사연잇슈]",
+          "url": "https://n.news.naver.com/article/081/0003705673",
+          "oid": "081",
+          "aid": "0003705673"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "‘제자 성폭행’ 남경주 선처 호소한 송승환 “탄원서 철회하겠다”",
+          "url": "https://n.news.naver.com/article/081/0003705666",
+          "oid": "081",
+          "aid": "0003705666"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "‘이란 고사작전’ 강화하는 美 “군사행동 필요없어”…휴짓조각되는 이란 리알화 [핫이슈]",
+          "url": "https://n.news.naver.com/article/081/0003705665",
+          "oid": "081",
+          "aid": "0003705665"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "한솥밥 먹다 갈라진 조폭들…장례식장서 마주치자 ‘집단 난투극’",
+          "url": "https://n.news.naver.com/article/081/0003705619",
+          "oid": "081",
+          "aid": "0003705619"
+        }
+      ],
+      "count": 6
+    },
+    "한국일보": {
+      "oid": "469",
+      "url": "https://media.naver.com/press/469",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] 김건희 '매관매직' 징역 5년 확정… 대법, 바쉐론 시계는 무죄 인정",
+          "url": "https://n.news.naver.com/article/469/0000969261",
+          "oid": "469",
+          "aid": "0000969261"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[속보] \"중국, 북핵 인정 못할 것\" 일축한 청와대... \"중국의 침묵, 가볍게 보진 않아\"",
+          "url": "https://n.news.naver.com/article/469/0000969288",
+          "oid": "469",
+          "aid": "0000969288"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "계엄 해제 찬성하자 \"배신자\" 꼬리표... 박정하 \"국민의힘, '계몽령' 세력 절연해야\" [계엄 2년]",
+          "url": "https://n.news.naver.com/article/469/0000969270",
+          "oid": "469",
+          "aid": "0000969270"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "설거지하다 국회 담 넘은 임미애… \"절박했던 그때와 달리 정치가 국민 걱정시켜\"",
+          "url": "https://n.news.naver.com/article/469/0000969259",
+          "oid": "469",
+          "aid": "0000969259"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "[속보] 김성태 '대북송금' 뇌물공여 1심 재판 다시...대법, \"이중기소 아니다\"",
+          "url": "https://n.news.naver.com/article/469/0000969277",
+          "oid": "469",
+          "aid": "0000969277"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "[단독] 母子 숨진 가양동 아파트 화재… 간병하던 아들 '방화'에 무게",
+          "url": "https://n.news.naver.com/article/469/0000969271",
+          "oid": "469",
+          "aid": "0000969271"
+        }
+      ],
+      "count": 6
+    },
+    "머니투데이": {
+      "oid": "008",
+      "url": "https://media.naver.com/press/008",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+          "url": "https://n.news.naver.com/article/008/0005450172",
+          "oid": "008",
+          "aid": "0005450172"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
+          "url": "https://n.news.naver.com/article/008/0005450173",
+          "oid": "008",
+          "aid": "0005450173"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "월세 100만원 받던 집을 95만원에?…공공매입임대 실효성 '글쎄'",
+          "url": "https://n.news.naver.com/article/008/0005450166",
+          "oid": "008",
+          "aid": "0005450166"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "가슴에 폰 숨긴 여고생...커닝 잡은 교사에 \"성추행·학대\" 고소",
+          "url": "https://n.news.naver.com/article/008/0005450078",
+          "oid": "008",
+          "aid": "0005450078"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "얼굴 걷어차고 다리 걸어 넘어뜨리고…인천 중학생 집단폭행 영상 '공분'",
+          "url": "https://n.news.naver.com/article/008/0005450183",
+          "oid": "008",
+          "aid": "0005450183"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "中, 김정은 '트럼프·푸틴급' 대우?…극비공간 '중난하이' 어떤 곳",
+          "url": "https://n.news.naver.com/article/008/0005450159",
+          "oid": "008",
+          "aid": "0005450159"
+        }
+      ],
+      "count": 6
+    },
+    "매일경제": {
+      "oid": "009",
+      "url": "https://media.naver.com/press/009",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "8400만원짜리 차, 4800만원까지 내렸다…안전의 대명사 ‘볼보’의 굴욕",
+          "url": "https://n.news.naver.com/article/009/0005772665",
+          "oid": "009",
+          "aid": "0005772665"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "“매년 11만원 그냥 날릴뻔”…가입 창구 따라 평생 수수료 갈리는 ‘IRP 통장’",
+          "url": "https://n.news.naver.com/article/009/0005772768",
+          "oid": "009",
+          "aid": "0005772768"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "“하나만 보고 자려 했는데 새벽 3시”…10명 중 7명은 매일 보는 ‘이것’",
+          "url": "https://n.news.naver.com/article/009/0005772692",
+          "oid": "009",
+          "aid": "0005772692"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "“새 담임은 임신 안했으면 좋겠다”…학부모 황당 민원 ‘논란’, 中 발칵",
+          "url": "https://n.news.naver.com/article/009/0005772704",
+          "oid": "009",
+          "aid": "0005772704"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "성폭행범에 뮤지컬학과 추천?…남경주·유준상 사태 작심 풍자한 유튜버",
+          "url": "https://n.news.naver.com/article/009/0005772658",
+          "oid": "009",
+          "aid": "0005772658"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
+          "url": "https://n.news.naver.com/article/009/0005772659",
+          "oid": "009",
+          "aid": "0005772659"
+        }
+      ],
+      "count": 6
+    },
+    "서울경제": {
+      "oid": "011",
+      "url": "https://media.naver.com/press/011",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "‘매관매직’ 김건희 징역 5년 확정...‘바쉐론 시계’ 수수는 무죄",
+          "url": "https://n.news.naver.com/article/011/0004688972",
+          "oid": "011",
+          "aid": "0004688972"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "아이오닉 5가 운전자 없이 달린다…현대차 美 로보택시 상륙",
+          "url": "https://n.news.naver.com/article/011/0004688937",
+          "oid": "011",
+          "aid": "0004688937"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "요즘 사람들 동네 김밥집 잘 안가…“이대로는 못 버텨” 분식집 고민 커진 이유",
+          "url": "https://n.news.naver.com/article/011/0004688978",
+          "oid": "011",
+          "aid": "0004688978"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "일본서 술 한잔 받아마셨다가 ‘날벼락’…“눈 떠보니 카드로 5000만원 긁혔다”",
+          "url": "https://n.news.naver.com/article/011/0004688595",
+          "oid": "011",
+          "aid": "0004688595"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "아내가 9억 짜리 두 채 보유하면 종부세 부과, 부부가 한 채씩 가지면 비과세…인별 과세 형평성 논란",
+          "url": "https://n.news.naver.com/article/011/0004688944",
+          "oid": "011",
+          "aid": "0004688944"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "68년생부터 재고용…73년생 ‘정년 65세’",
+          "url": "https://n.news.naver.com/article/011/0004688707",
+          "oid": "011",
+          "aid": "0004688707"
+        }
+      ],
+      "count": 6
+    },
+    "파이낸셜뉴스": {
+      "oid": "014",
+      "url": "https://media.naver.com/press/014",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "15억 아파트 8억에 나왔다...반값에 너도나도, 4만4000명 우르르",
+          "url": "https://n.news.naver.com/article/014/0005613514",
+          "oid": "014",
+          "aid": "0005613514"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김건희 '매관매직' 징역 5년 확정... 대법, 바쉐론 손목시계 무죄도 유지",
+          "url": "https://n.news.naver.com/article/014/0005613763",
+          "oid": "014",
+          "aid": "0005613763"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[속보]청와대 \"전작권 전환 거의 마지막…연합사 해체, 사실 아냐\"",
+          "url": "https://n.news.naver.com/article/014/0005613781",
+          "oid": "014",
+          "aid": "0005613781"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "\"13만원 청구하던 도수치료가 4만원으로\"..실손보험료 인상폭 줄어드나",
+          "url": "https://n.news.naver.com/article/014/0005613491",
+          "oid": "014",
+          "aid": "0005613491"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "'스마트폰 커닝' 적발한 교사, 아동학대·성추행 혐의로 고소당했다",
+          "url": "https://n.news.naver.com/article/014/0005613748",
+          "oid": "014",
+          "aid": "0005613748"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "李대통령, 與 4선 의원들과 7일 靑만찬…김민석·정청래 등 참석 주목",
+          "url": "https://n.news.naver.com/article/014/0005613728",
+          "oid": "014",
+          "aid": "0005613728"
+        }
+      ],
+      "count": 6
+    },
+    "한국경제": {
+      "oid": "015",
+      "url": "https://media.naver.com/press/015",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"패딩에 40만원 쓰느니 차라리\"…올겨울 이렇게 버틴다 [트렌드+]",
+          "url": "https://n.news.naver.com/article/015/0005361345",
+          "oid": "015",
+          "aid": "0005361345"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "자신만만하던 젠슨 황, 이틀 만에…진술서에서 뺀 '한 문장' [이상은의 워싱턴나우]",
+          "url": "https://n.news.naver.com/article/015/0005361490",
+          "oid": "015",
+          "aid": "0005361490"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "'매관매직' 김건희, 징역 5년 확정…바쉐론 시계는 무죄",
+          "url": "https://n.news.naver.com/article/015/0005361476",
+          "oid": "015",
+          "aid": "0005361476"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "과일값 다 오르는데…\"이건 박스째 쟁여두고 먹어요\" [박상경의 영수증 리뷰]",
+          "url": "https://n.news.naver.com/article/015/0005361462",
+          "oid": "015",
+          "aid": "0005361462"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"똑같이 IRP에 5000만원 넣었는데\"…수수료 295만원 아낀 비결",
+          "url": "https://n.news.naver.com/article/015/0005361489",
+          "oid": "015",
+          "aid": "0005361489"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "세종 흉기난동범 수법 보니…택배기사 옷 입고 박스에 흉기 숨겨",
+          "url": "https://n.news.naver.com/article/015/0005361484",
+          "oid": "015",
+          "aid": "0005361484"
+        }
+      ],
+      "count": 6
+    },
+    "헤럴드경제": {
+      "oid": "016",
+      "url": "https://media.naver.com/press/016",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "“삼전·하이닉스만 82조원어치 순매수”…코스피서 역대급으로 돈 쏟아부은 ‘큰손’ 정체",
+          "url": "https://n.news.naver.com/article/016/0002731924",
+          "oid": "016",
+          "aid": "0002731924"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[속보]靑 “中, 북한 핵보유국 지위 표현 쓴 적 없어....美 인정 가능성도 없어”",
+          "url": "https://n.news.naver.com/article/016/0002732150",
+          "oid": "016",
+          "aid": "0002732150"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "“월 100만원 보장할게” 앳된 중학생 후배는 ‘마약 드라퍼’의 수렁에 빠졌다 [세상&]",
+          "url": "https://n.news.naver.com/article/016/0002732143",
+          "oid": "016",
+          "aid": "0002732143"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "“연말만 되면 ‘이 종목’들은 또 오른다?” 반도체주는 아니다…평균 46% 급등",
+          "url": "https://n.news.naver.com/article/016/0002731980",
+          "oid": "016",
+          "aid": "0002731980"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "[속보] 김건희, ‘매관매직’ 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/016/0002732039",
+          "oid": "016",
+          "aid": "0002732039"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "“손님 몰리고 설거지 쌓여서” 10대 알바생들 마음대로 영업 중지…사장 “인간적으로 배신감”",
+          "url": "https://n.news.naver.com/article/016/0002731996",
+          "oid": "016",
+          "aid": "0002731996"
+        }
+      ],
+      "count": 6
+    },
+    "이데일리": {
+      "oid": "018",
+      "url": "https://media.naver.com/press/018",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"비트코인 가치 '0' 될 것\" 억만장자도 경고 …'AI 암호 해독' 공포",
+          "url": "https://n.news.naver.com/article/018/0006419557",
+          "oid": "018",
+          "aid": "0006419557"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "“내년 태어나면 최대 2000만원”…복지예산 153조 역대 최대",
+          "url": "https://n.news.naver.com/article/018/0006419598",
+          "oid": "018",
+          "aid": "0006419598"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "\"인형인 줄 알았다\"던 구로 '미라 시신' 사건…끝내 사인 불명",
+          "url": "https://n.news.naver.com/article/018/0006419615",
+          "oid": "018",
+          "aid": "0006419615"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "중국인이 英명문대 점령…석사 강의실 전원이 중국인",
+          "url": "https://n.news.naver.com/article/018/0006419609",
+          "oid": "018",
+          "aid": "0006419609"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"육개장·불닭 제쳤다\"…40대 입맛 사로잡은 성시경 해장라면",
+          "url": "https://n.news.naver.com/article/018/0006419442",
+          "oid": "018",
+          "aid": "0006419442"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "“61만원 뺏고 흉기까지”…대전 살해범, 진검 든 주민 맞서자",
+          "url": "https://n.news.naver.com/article/018/0006419349",
+          "oid": "018",
+          "aid": "0006419349"
+        }
+      ],
+      "count": 6
+    },
+    "아시아경제": {
+      "oid": "277",
+      "url": "https://media.naver.com/press/277",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"드디어 때가 온 건가\" 돌아온 외국인 '삼전닉스' 5조 몰빵…개인은 '서학·동학' 엇갈려(종합)",
+          "url": "https://n.news.naver.com/article/277/0005851238",
+          "oid": "277",
+          "aid": "0005851238"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "\"용기 대단하네\" 화제…\"편하게 말 걸어 주세요\" 거리로 나선 20대 개발자",
+          "url": "https://n.news.naver.com/article/277/0005851226",
+          "oid": "277",
+          "aid": "0005851226"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[속보] 靑 \"북중 회담 결과, 中 설명 청취 예정…비핵화 입장 유지 기대\"",
+          "url": "https://n.news.naver.com/article/277/0005851503",
+          "oid": "277",
+          "aid": "0005851503"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "\"1인당 2300만원\"…국민연금 일반직, 넉달 밀린 성과급 받는다",
+          "url": "https://n.news.naver.com/article/277/0005851247",
+          "oid": "277",
+          "aid": "0005851247"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "6살 때 25센트로 콜라 팔던 소년, 매년 배당 1.1조 거물로…코카콜라의 추모",
+          "url": "https://n.news.naver.com/article/277/0005851429",
+          "oid": "277",
+          "aid": "0005851429"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "\"필로폰 한 게 제일 후회돼\"…'마약 실형' 한서희의 고백",
+          "url": "https://n.news.naver.com/article/277/0005851216",
+          "oid": "277",
+          "aid": "0005851216"
+        }
+      ],
+      "count": 6
+    },
+    "조선비즈": {
+      "oid": "366",
+      "url": "https://media.naver.com/press/366",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] 김건희 여사, ‘매관매직’ 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/366/0001209120",
+          "oid": "366",
+          "aid": "0001209120"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[단독] 변협, 이임성 특검에 법조윤리협 위원장직 사임서 제출 요구",
+          "url": "https://n.news.naver.com/article/366/0001209143",
+          "oid": "366",
+          "aid": "0001209143"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "與 “尹과 판박이”·野 “내란 몰이”…비상계엄 2주년에도 엇갈린 여야",
+          "url": "https://n.news.naver.com/article/366/0001209142",
+          "oid": "366",
+          "aid": "0001209142"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "[동네톡톡] “대구를 사랑한다”던 워런 버핏… 대구텍으로 맺은 20년 인연",
+          "url": "https://n.news.naver.com/article/366/0001209115",
+          "oid": "366",
+          "aid": "0001209115"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "상위 10%가 순자산 절반 가까이 보유… 소득 불평등도 2년 연속 확대",
+          "url": "https://n.news.naver.com/article/366/0001209139",
+          "oid": "366",
+          "aid": "0001209139"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "김민석, 조희대 겨냥 “계엄 당시 사법부 침묵 부끄러워”",
+          "url": "https://n.news.naver.com/article/366/0001209082",
+          "oid": "366",
+          "aid": "0001209082"
+        }
+      ],
+      "count": 6
+    },
+    "연합뉴스": {
+      "oid": "001",
+      "url": "https://media.naver.com/press/001",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "김건희 '매관매직' 징역 5년 확정…귀금속·그림·디올백(종합)",
+          "url": "https://n.news.naver.com/article/001/0016478526",
+          "oid": "001",
+          "aid": "0016478526"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "대법 \"김성태 '대북송금 뇌물' 이중기소 아냐\"…1심 재판 다시(종합)",
+          "url": "https://n.news.naver.com/article/001/0016478607",
+          "oid": "001",
+          "aid": "0016478607"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "계엄가담 軍장성 2심 시작…\"내란 현실화 역할\"vs\"조작기소 끝판왕\"",
+          "url": "https://n.news.naver.com/article/001/0016478456",
+          "oid": "001",
+          "aid": "0016478456"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "靑 \"전작권 조기전환 위한 연합사 해체, 사실 아냐\"",
+          "url": "https://n.news.naver.com/article/001/0016478613",
+          "oid": "001",
+          "aid": "0016478613"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "[속보] 코스피, 2.8% 상승 장중 5,500선 탈환",
+          "url": "https://n.news.naver.com/article/001/0016478622",
+          "oid": "001",
+          "aid": "0016478622"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "집값·주가 상승에 가구 자산 5% 늘어…자산 불평등 역대 최고",
+          "url": "https://n.news.naver.com/article/001/0016478556",
+          "oid": "001",
+          "aid": "0016478556"
+        }
+      ],
+      "count": 6
+    },
+    "뉴시스": {
+      "oid": "003",
+      "url": "https://media.naver.com/press/003",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "김건희 '매관매직' 징역 5년 확정…'바쉐론 시계' 수수 무죄",
+          "url": "https://n.news.naver.com/article/003/0014361029",
+          "oid": "003",
+          "aid": "0014361029"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "이 대통령 \"2년 전 친위쿠데타 좌절시킨 위대한 국민…감사하고 존경하며 사랑한다\"",
+          "url": "https://n.news.naver.com/article/003/0014360363",
+          "oid": "003",
+          "aid": "0014360363"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "삶 포기 문건·흉기 2자루…세종 학교난동범, 범행 정황 속속 드러나",
+          "url": "https://n.news.naver.com/article/003/0014361138",
+          "oid": "003",
+          "aid": "0014361138"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "주말마다 서울 도로 막는 마라톤, 14개서 8개로 줄인다",
+          "url": "https://n.news.naver.com/article/003/0014361004",
+          "oid": "003",
+          "aid": "0014361004"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "밸류업 공시 기업 809곳…전체 시총 82.5% 차지",
+          "url": "https://n.news.naver.com/article/003/0014360978",
+          "oid": "003",
+          "aid": "0014360978"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "AI에 \"본사 폭파\" 화풀이했더니 경찰특공대가 집 앞에…혹시 내 대화도 실시간 감시?",
+          "url": "https://n.news.naver.com/article/003/0014361001",
+          "oid": "003",
+          "aid": "0014361001"
+        }
+      ],
+      "count": 6
+    },
+    "뉴스1": {
+      "oid": "421",
+      "url": "https://media.naver.com/press/421",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "위성락 \"북중 교류, 한반도 평화·안정 기여하길…시진핑 '역내 평화' 발언 주목\"",
+          "url": "https://n.news.naver.com/article/421/0009324875",
+          "oid": "421",
+          "aid": "0009324875"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김건희 '매관매직' 징역 5년 확정…바쉐론 시계·세한도는 무죄(종합)",
+          "url": "https://n.news.naver.com/article/421/0009324805",
+          "oid": "421",
+          "aid": "0009324805"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "李대통령 \"성공확률 90% 친위쿠데타, 국민이 목숨 걸고 함께 싸워 좌절\"",
+          "url": "https://n.news.naver.com/article/421/0009324073",
+          "oid": "421",
+          "aid": "0009324073"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "가구당 평균 빚 9679만 원 '역대 최대'…30대는 연 1817만 원 갚았다",
+          "url": "https://n.news.naver.com/article/421/0009324859",
+          "oid": "421",
+          "aid": "0009324859"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "주말마다 막히는 서울 도심…내년 마라톤 대회 14개서 8개로 줄인다",
+          "url": "https://n.news.naver.com/article/421/0009324599",
+          "oid": "421",
+          "aid": "0009324599"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "대법, 김성태 '대북송금 뇌물' 이중 기소 아냐…1심 다시 재판(종합)",
+          "url": "https://n.news.naver.com/article/421/0009324894",
+          "oid": "421",
+          "aid": "0009324894"
+        }
+      ],
+      "count": 6
+    },
+    "YTN": {
+      "oid": "052",
+      "url": "https://media.naver.com/press/052",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "DL이앤씨, '갑질' 이해욱 직접 업무지시 배제...사과 없는 '반쪽'",
+          "url": "https://n.news.naver.com/article/052/0002441700",
+          "oid": "052",
+          "aid": "0002441700"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "'세무사 수석' 구속 심사...\"다시 한 번 죄송하다\"",
+          "url": "https://n.news.naver.com/article/052/0002441696",
+          "oid": "052",
+          "aid": "0002441696"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "61만 원 빼앗고 흉기 살해 30대...오늘 구속 심사",
+          "url": "https://n.news.naver.com/article/052/0002441694",
+          "oid": "052",
+          "aid": "0002441694"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "'4조 원 증액' 밀실 협상 비판...'비상계엄 2주년' 공방",
+          "url": "https://n.news.naver.com/article/052/0002441693",
+          "oid": "052",
+          "aid": "0002441693"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "중국 정치의 심장부에 선 김정은...\"이제 한국은 관심 밖\" 외신의 우려 [Y녹취록]",
+          "url": "https://n.news.naver.com/article/052/0002441604",
+          "oid": "052",
+          "aid": "0002441604"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 01:43",
+          "url": "https://n.news.naver.com/article/052/0002441689",
+          "oid": "052",
+          "aid": "0002441689"
+        }
+      ],
+      "count": 6
+    },
+    "SBS": {
+      "oid": "055",
+      "url": "https://media.naver.com/press/055",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[영상] 김건희, '매관매직' 징역 5년 확정…'시계'는 무죄",
+          "url": "https://n.news.naver.com/article/055/0001407769",
+          "oid": "055",
+          "aid": "0001407769"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김성태 '대북송금 뇌물' 1심 다시 한다…\"이중기소 아냐\"",
+          "url": "https://n.news.naver.com/article/055/0001407777",
+          "oid": "055",
+          "aid": "0001407777"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "서울시 내년 도심 마라톤대회 8개 제한…선정 기준 공개",
+          "url": "https://n.news.naver.com/article/055/0001407775",
+          "oid": "055",
+          "aid": "0001407775"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "손 붙들고 \"도와주세요\"…80대 어르신 울컥하게 한 장면",
+          "url": "https://n.news.naver.com/article/055/0001407729",
+          "oid": "055",
+          "aid": "0001407729"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"커피는 기사님께\" 선물했다가…\"약소하지만\" 뜻밖 문자",
+          "url": "https://n.news.naver.com/article/055/0001407723",
+          "oid": "055",
+          "aid": "0001407723"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 01:07",
+          "url": "https://n.news.naver.com/article/055/0001407700",
+          "oid": "055",
+          "aid": "0001407700"
+        }
+      ],
+      "count": 6
+    },
+    "KBS": {
+      "oid": "056",
+      "url": "https://media.naver.com/press/056",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "대법, 김건희 ‘매관매직’ 징역 5년 확정…총 징역 9년",
+          "url": "https://n.news.naver.com/article/056/0012306245",
+          "oid": "056",
+          "aid": "0012306245"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "이 대통령 “친위 쿠데타 저지 국민 뜻 따라 분골쇄신”",
+          "url": "https://n.news.naver.com/article/056/0012306246",
+          "oid": "056",
+          "aid": "0012306246"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "‘우랄 블로킹’에 ‘태풍’까지…올가을 요동쳤다",
+          "url": "https://n.news.naver.com/article/056/0012306242",
+          "oid": "056",
+          "aid": "0012306242"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "민폐 논란에 서울시 마라톤 47→28개로 확 줄인다 [지금뉴스]",
+          "url": "https://n.news.naver.com/article/056/0012306205",
+          "oid": "056",
+          "aid": "0012306205"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "‘AI 부정행위’ 세무사 수석 구속 심사…“수험생께 죄송”",
+          "url": "https://n.news.naver.com/article/056/0012306252",
+          "oid": "056",
+          "aid": "0012306252"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 01:01",
+          "url": "https://n.news.naver.com/article/056/0012306221",
+          "oid": "056",
+          "aid": "0012306221"
+        }
+      ],
+      "count": 6
+    },
+    "MBN": {
+      "oid": "057",
+      "url": "https://media.naver.com/press/057",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "김건희 '매관매직' 징역 5년 확정…대법, 양측 상고 모두 기각",
+          "url": "https://n.news.naver.com/article/057/0001981003",
+          "oid": "057",
+          "aid": "0001981003"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "이 대통령 \"성공확률 90% 친위쿠데타, 국민이 막아…감사하고 존경\"",
+          "url": "https://n.news.naver.com/article/057/0001980966",
+          "oid": "057",
+          "aid": "0001980966"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[단독] \"내 여자야\"…현직 주한미군, 한국인 폭행 뒤 도주했다가 덜미",
+          "url": "https://n.news.naver.com/article/057/0001980998",
+          "oid": "057",
+          "aid": "0001980998"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "\"손님 몰리면 힘들어\"…사장님 몰래 가게 문 닫은 10대 알바생들",
+          "url": "https://n.news.naver.com/article/057/0001980964",
+          "oid": "057",
+          "aid": "0001980964"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "청와대 \"중국, 북한 핵보유 인정 못할 것\"",
+          "url": "https://n.news.naver.com/article/057/0001981012",
+          "oid": "057",
+          "aid": "0001981012"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "'애견훈련소서 불법 의료행위'…대표 불구속 입건",
+          "url": "https://n.news.naver.com/article/057/0001980989",
+          "oid": "057",
+          "aid": "0001980989"
+        }
+      ],
+      "count": 6
+    },
+    "MBC": {
+      "oid": "214",
+      "url": "https://media.naver.com/press/214",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "김건희 '매관매직' 징역 5년 확정‥바쉐론 시계 수수 무죄",
+          "url": "https://n.news.naver.com/article/214/0001539722",
+          "oid": "214",
+          "aid": "0001539722"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김민석 \"사법부, 비상계엄 때 발언했어야‥굉장히 부끄럽다\"",
+          "url": "https://n.news.naver.com/article/214/0001539723",
+          "oid": "214",
+          "aid": "0001539723"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[단독] '리트 만점'의 질문 \"인산이 왜 P인가요\"‥그림변환 과외의 전말",
+          "url": "https://n.news.naver.com/article/214/0001539663",
+          "oid": "214",
+          "aid": "0001539663"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "처음 본 여성 납치해 61만 원 빼앗고‥끝내 살해",
+          "url": "https://n.news.naver.com/article/214/0001539646",
+          "oid": "214",
+          "aid": "0001539646"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "배터리 빌려 타면‥국산 전기차 얼마나 싸질까?",
+          "url": "https://n.news.naver.com/article/214/0001539650",
+          "oid": "214",
+          "aid": "0001539650"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 03:26",
+          "url": "https://n.news.naver.com/article/214/0001539736",
+          "oid": "214",
+          "aid": "0001539736"
+        }
+      ],
+      "count": 6
+    },
+    "연합뉴스TV": {
+      "oid": "422",
+      "url": "https://media.naver.com/press/422",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "대법, 김건희 '매관매직' 징역 5년 확정…반클리프 목걸이 등 유죄",
+          "url": "https://n.news.naver.com/article/422/0000932510",
+          "oid": "422",
+          "aid": "0000932510"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "대법, 김성태 '대북송금 뇌물' 공소기각 파기…1심 다시",
+          "url": "https://n.news.naver.com/article/422/0000932522",
+          "oid": "422",
+          "aid": "0000932522"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "코스피, 美기술주 약세에도 상승…5,400선 회복",
+          "url": "https://n.news.naver.com/article/422/0000932499",
+          "oid": "422",
+          "aid": "0000932499"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "송승환도 '제자 성폭행 혐의' 남경주 선처 탄원 철회…\"피해자에 사과\"",
+          "url": "https://n.news.naver.com/article/422/0000932444",
+          "oid": "422",
+          "aid": "0000932444"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "서울시, 내년 도심 마라톤대회 8개로 제한…혼잡 최소화",
+          "url": "https://n.news.naver.com/article/422/0000932523",
+          "oid": "422",
+          "aid": "0000932523"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "\"담배 줘, 용돈 내놔\"…중학생이 부모 흉기 위협에 폭행까지",
+          "url": "https://n.news.naver.com/article/422/0000932518",
+          "oid": "422",
+          "aid": "0000932518"
+        }
+      ],
+      "count": 6
+    },
+    "JTBC": {
+      "oid": "437",
+      "url": "https://media.naver.com/press/437",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "디올백·목걸이·금거북이 유죄, 3990만원 바쉐론시계 무죄…김건희 '징역 5년' 확정",
+          "url": "https://n.news.naver.com/article/437/0000523742",
+          "oid": "437",
+          "aid": "0000523742"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "\"금거북이 5돈밖에 안 되는데\" 김건희 측, '유죄' 뒤 \"어쨌든\" [현장영상]",
+          "url": "https://n.news.naver.com/article/437/0000523747",
+          "oid": "437",
+          "aid": "0000523747"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "대법 \"김성태 대북송금 뇌물 혐의, 이중기소 아냐\"…다시 1심으로",
+          "url": "https://n.news.naver.com/article/437/0000523746",
+          "oid": "437",
+          "aid": "0000523746"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "'제자 성폭행' 남경주, 법정서 \"로맨틱, 에로틱한 분위기였다\"…피해자는 절규",
+          "url": "https://n.news.naver.com/article/437/0000523752",
+          "oid": "437",
+          "aid": "0000523752"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"관계해 봤겠네\" 40분간 성희롱한 택시기사…경찰 \"처벌 어렵다\"",
+          "url": "https://n.news.naver.com/article/437/0000523676",
+          "oid": "437",
+          "aid": "0000523676"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 01:14",
+          "url": "https://n.news.naver.com/article/437/0000523698",
+          "oid": "437",
+          "aid": "0000523698"
+        }
+      ],
+      "count": 6
+    },
+    "TV조선": {
+      "oid": "448",
+      "url": "https://media.naver.com/press/448",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[티조챗] \"계엄은 내란이다 vs 아니다\" 격차 2년새 22%p 급감…달라진 여론 왜?",
+          "url": "https://n.news.naver.com/article/448/0000655005",
+          "oid": "448",
+          "aid": "0000655005"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "AI에 무슨 말 했길래…美 FBI 요청에 경찰까지 출동?",
+          "url": "https://n.news.naver.com/article/448/0000655006",
+          "oid": "448",
+          "aid": "0000655006"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[단독] 李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬…당 내홍 수습 주목",
+          "url": "https://n.news.naver.com/article/448/0000654969",
+          "oid": "448",
+          "aid": "0000654969"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "'추미애 견제용' 인사?…한준호 \"지명 후 가장 먼저 전화 주신 분\"",
+          "url": "https://n.news.naver.com/article/448/0000655003",
+          "oid": "448",
+          "aid": "0000655003"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "세종 흉기난동 피의자, 택배기사로 위장 침입…횟집용 칼로 범행",
+          "url": "https://n.news.naver.com/article/448/0000654997",
+          "oid": "448",
+          "aid": "0000654997"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "\"앨리스 황, 엔비디아에 정부 관계 일자리 요청했다\"",
+          "url": "https://n.news.naver.com/article/448/0000655004",
+          "oid": "448",
+          "aid": "0000655004"
+        }
+      ],
+      "count": 6
+    },
+    "채널A": {
+      "oid": "449",
+      "url": "https://media.naver.com/press/449",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보]대법원, 김건희 ‘매관매직 혐의’ 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/449/0000369488",
+          "oid": "449",
+          "aid": "0000369488"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아냐”…다시 1심 재판으로",
+          "url": "https://n.news.naver.com/article/449/0000369495",
+          "oid": "449",
+          "aid": "0000369495"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "서울중앙지법 부장 판사 회의 7일 개최…‘조희대 탄핵’ 대응 논의",
+          "url": "https://n.news.naver.com/article/449/0000369484",
+          "oid": "449",
+          "aid": "0000369484"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "[단독]세종시 중학교 흉기살해, 피해자 안전조치 기간 중 ‘직장’ 뚫렸다",
+          "url": "https://n.news.naver.com/article/449/0000369487",
+          "oid": "449",
+          "aid": "0000369487"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "DL이앤씨, ‘심야 400명 호출’ 이해욱 회장에 직접 업무지시 배제",
+          "url": "https://n.news.naver.com/article/449/0000369470",
+          "oid": "449",
+          "aid": "0000369470"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 01:02",
+          "url": "https://n.news.naver.com/article/449/0000369468",
+          "oid": "449",
+          "aid": "0000369468"
+        }
+      ],
+      "count": 6
+    },
+    "프레시안": {
+      "oid": "002",
+      "url": "https://media.naver.com/press/002",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] '전 여친 보복' 지인에 차량조회 후 집주소 알려준 경찰, 공소청 송치",
+          "url": "https://n.news.naver.com/article/002/0002468718",
+          "oid": "002",
+          "aid": "0002468718"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[속보] 대법도 \"김건희, '세한도·바쉐론 시계' 수수는 무죄\"…2년 깎은 항소심 확정",
+          "url": "https://n.news.naver.com/article/002/0002468734",
+          "oid": "002",
+          "aid": "0002468734"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "유승민, 이 대통령 직격 \"계엄 없으면 감옥 가있을 사람이 대통령 차지했다\"",
+          "url": "https://n.news.naver.com/article/002/0002468666",
+          "oid": "002",
+          "aid": "0002468666"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "장동혁, 12.3 2주년에 \"민주당 내란몰이\"…비상계엄 사과는 안해",
+          "url": "https://n.news.naver.com/article/002/0002468749",
+          "oid": "002",
+          "aid": "0002468749"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "李대통령 \"그날 밤, 죽음 각오한 분들 없었다면 어떻게 됐을까\"",
+          "url": "https://n.news.naver.com/article/002/0002468727",
+          "oid": "002",
+          "aid": "0002468727"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "\"여든의 주민은 '국민'에서 빠지고, 6155억 공사는 '국익'이 되나\"",
+          "url": "https://n.news.naver.com/article/002/0002468708",
+          "oid": "002",
+          "aid": "0002468708"
+        }
+      ],
+      "count": 6
+    },
+    "오마이뉴스": {
+      "oid": "047",
+      "url": "https://media.naver.com/press/047",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "윤석열 사형 구형한 그가 \"윤석열 안타깝다\"한 이유",
+          "url": "https://n.news.naver.com/article/047/0002538187",
+          "oid": "047",
+          "aid": "0002538187"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "성큼 가까워진 북중... 청와대 \"일관성과 인내 유지해야\"",
+          "url": "https://n.news.naver.com/article/047/0002538190",
+          "oid": "047",
+          "aid": "0002538190"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "\"판사들, 법원 습격 규탄 찬성 59%  조희대 탄핵 반대 86%\"",
+          "url": "https://n.news.naver.com/article/047/0002538182",
+          "oid": "047",
+          "aid": "0002538182"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "'중기중앙회장' 출마 선언한 심승일, '일체형 협동조합' 구상 제시",
+          "url": "https://n.news.naver.com/article/047/0002538189",
+          "oid": "047",
+          "aid": "0002538189"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "박수현 충남지사 \"서산공항, 국가재정법 통과로 재도전 길 열려\"",
+          "url": "https://n.news.naver.com/article/047/0002538184",
+          "oid": "047",
+          "aid": "0002538184"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "서산 지역구 도의원 3인방, '서산공항 정상화·철도시대 개막' 총력",
+          "url": "https://n.news.naver.com/article/047/0002538183",
+          "oid": "047",
+          "aid": "0002538183"
+        }
+      ],
+      "count": 6
+    },
+    "노컷뉴스": {
+      "oid": "079",
+      "url": "https://media.naver.com/press/079",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] 대법원, 김건희 '매관매직' 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/079/0004216531",
+          "oid": "079",
+          "aid": "0004216531"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "송영길 \"유시민, 뭔가 긁힌 게 있나…눈빛이 무서워\"",
+          "url": "https://n.news.naver.com/article/079/0004216486",
+          "oid": "079",
+          "aid": "0004216486"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "가구 평균 자산 5억 9478만원…순자산 상위 10%가 47% 차지",
+          "url": "https://n.news.naver.com/article/079/0004216561",
+          "oid": "079",
+          "aid": "0004216561"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "오세훈 \"국민 여러분께 무거운 책임감, 다시 한 번 사과\"",
+          "url": "https://n.news.naver.com/article/079/0004216544",
+          "oid": "079",
+          "aid": "0004216544"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"담배·용돈 안 줘서\" 부모 흉기 위협하고 폭행한 중학생 붙잡혀",
+          "url": "https://n.news.naver.com/article/079/0004216517",
+          "oid": "079",
+          "aid": "0004216517"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "이기인 \"단식 나흘째, 與 조희대 탄핵 사유 긁어모으는 듯\"[여의도사자후]",
+          "url": "https://n.news.naver.com/article/079/0004216540",
+          "oid": "079",
+          "aid": "0004216540"
+        }
+      ],
+      "count": 6
+    },
+    "데일리안": {
+      "oid": "119",
+      "url": "https://media.naver.com/press/119",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] 대법, '매관매직' 혐의 김건희 징역 5년 확정",
+          "url": "https://n.news.naver.com/article/119/0003162432",
+          "oid": "119",
+          "aid": "0003162432"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "\"철도노조 때문에 아침저녁으로 무슨 고생이야\" [박영국의 디스]",
+          "url": "https://n.news.naver.com/article/119/0003162415",
+          "oid": "119",
+          "aid": "0003162415"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "위성락 \"中 '역내 평화·안정 지켜야' 밝힌 점 주목…북중 교류, 한반도 안정 기여하길\"",
+          "url": "https://n.news.naver.com/article/119/0003162485",
+          "oid": "119",
+          "aid": "0003162485"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "'이 게임' 출시했더니 현실 범죄율 줄었다?...美서 난리난 이유",
+          "url": "https://n.news.naver.com/article/119/0003162366",
+          "oid": "119",
+          "aid": "0003162366"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "현대차, 30년 만의 국내 신공장…울산서 세운 '전기차 기술 혁신'",
+          "url": "https://n.news.naver.com/article/119/0003162433",
+          "oid": "119",
+          "aid": "0003162433"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\"",
+          "url": "https://n.news.naver.com/article/119/0003162183",
+          "oid": "119",
+          "aid": "0003162183"
+        }
+      ],
+      "count": 6
+    }
+  },
+  "errors": {}
+}
