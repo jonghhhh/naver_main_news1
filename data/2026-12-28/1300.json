@@ -1,0 +1,1933 @@
+{
+  "collected_at": "2026-12-28T11:32:36.554346+09:00",
+  "collected_at_kst": "2026-12-28 11:32:36",
+  "press_count": 35,
+  "presses": {
+    "국민일보": {
+      "oid": "005",
+      "url": "https://media.naver.com/press/005",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "李, 국힘 향해 “모르고 흥분했나, 알면서 선동하나…권한 의미 알고 시비거나”",
+          "url": "https://n.news.naver.com/article/005/0001893759",
+          "oid": "005",
+          "aid": "0001893759"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김민석 “조희대 탄핵 역풍, 생각보다 심각…대표 거취와는 무관”",
+          "url": "https://n.news.naver.com/article/005/0001893767",
+          "oid": "005",
+          "aid": "0001893767"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[단독] 눈물나는 20대… 다니던 직장서도 밀려났다",
+          "url": "https://n.news.naver.com/article/005/0001893669",
+          "oid": "005",
+          "aid": "0001893669"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "AI가 바꾼 의대 꿀보직·헬보직… 수술과 뜨고 판독·검사 지고",
+          "url": "https://n.news.naver.com/article/005/0001893750",
+          "oid": "005",
+          "aid": "0001893750"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "트럭서 쏟아진 연어 24t…경찰 공포탄에도 ‘싹쓸이’",
+          "url": "https://n.news.naver.com/article/005/0001893780",
+          "oid": "005",
+          "aid": "0001893780"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "이재명 대통령 지지율 5주 만에 반등 31.6%… 2.3%p 상승",
+          "url": "https://n.news.naver.com/article/005/0001893762",
+          "oid": "005",
+          "aid": "0001893762"
+        }
+      ],
+      "count": 6
+    },
+    "동아일보": {
+      "oid": "020",
+      "url": "https://media.naver.com/press/020",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "‘독재 선언’ 비판한 野에…李 “모르고 흥분하나, 알면서 선동하나”",
+          "url": "https://n.news.naver.com/article/020/0003772817",
+          "oid": "020",
+          "aid": "0003772817"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "야간배송 기사들 “월 12일만 일하라니…투잡 뛰란 말이냐” 반발",
+          "url": "https://n.news.naver.com/article/020/0003772721",
+          "oid": "020",
+          "aid": "0003772721"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "AI대부 힌턴 “내년 체르노빌 같은 재앙 겪을 가능성 높아”",
+          "url": "https://n.news.naver.com/article/020/0003772843",
+          "oid": "020",
+          "aid": "0003772843"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "마약 알아챈 배달기사, 판매상 유인·납치해 몸값 1800만원 뜯어가",
+          "url": "https://n.news.naver.com/article/020/0003772795",
+          "oid": "020",
+          "aid": "0003772795"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "‘조석래 사망 의혹’ 前서울대병원 의사 2명 내사",
+          "url": "https://n.news.naver.com/article/020/0003772794",
+          "oid": "020",
+          "aid": "0003772794"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "연어 24t 실은 트럭 전복…아르헨 주민 500명 몰려 아수라장",
+          "url": "https://n.news.naver.com/article/020/0003772837",
+          "oid": "020",
+          "aid": "0003772837"
+        }
+      ],
+      "count": 6
+    },
+    "문화일보": {
+      "oid": "021",
+      "url": "https://media.naver.com/press/021",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "한동훈의 저격…“李대통령, 번지수 잘못 찾았다”",
+          "url": "https://n.news.naver.com/article/021/0002842881",
+          "oid": "021",
+          "aid": "0002842881"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "“70대 노인 서 있는데, 젊은 승객들 교통약자석 앉아 못 본 척”",
+          "url": "https://n.news.naver.com/article/021/0002842823",
+          "oid": "021",
+          "aid": "0002842823"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[속보]전북 익산서 스토킹 피해 여성에 흉기휘두른 60대 긴급체포",
+          "url": "https://n.news.naver.com/article/021/0002842888",
+          "oid": "021",
+          "aid": "0002842888"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "대통령 지시로 들여다봤더니…부산 환경미화원 인건비 16억 원 덜 지급",
+          "url": "https://n.news.naver.com/article/021/0002842892",
+          "oid": "021",
+          "aid": "0002842892"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "“한국 좋아”한다는 일본인 역대급…여론조사서 비호감 최초 역전",
+          "url": "https://n.news.naver.com/article/021/0002842868",
+          "oid": "021",
+          "aid": "0002842868"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "세계적 음악가 · 배우 부부를 北에 넘기려 한 ‘佛의 어머니’ … “공포가 우리를 늘 따라다녔다”[장재선의 한국문화 ‘논란의 초상들’]",
+          "url": "https://n.news.naver.com/article/021/0002842866",
+          "oid": "021",
+          "aid": "0002842866"
+        }
+      ],
+      "count": 6
+    },
+    "세계일보": {
+      "oid": "022",
+      "url": "https://media.naver.com/press/022",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[단독] 이사하고 경호원까지 붙였는데… 스토킹 ‘고위험군’ 여성 결국 흉기 피습",
+          "url": "https://n.news.naver.com/article/022/0004186270",
+          "oid": "022",
+          "aid": "0004186270"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "아직 젊은데 췌장암이라니... 비만 아니어도 과체중이면 발병위험 39% 높다",
+          "url": "https://n.news.naver.com/article/022/0004186203",
+          "oid": "022",
+          "aid": "0004186203"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "삼성전자 100주에 53만원?…연말 배당일 하루 늦게 사면 결산배당 ‘0원’",
+          "url": "https://n.news.naver.com/article/022/0004186204",
+          "oid": "022",
+          "aid": "0004186204"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "'10명 중 7명 생존' 한국 암 치료 성적표…오래 가는 소화불량은 주의 [수민이가 궁금해요]",
+          "url": "https://n.news.naver.com/article/022/0004186207",
+          "oid": "022",
+          "aid": "0004186207"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "29일부터 배당락…증시에 부정적 영향 미칠까",
+          "url": "https://n.news.naver.com/article/022/0004186258",
+          "oid": "022",
+          "aid": "0004186258"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "“양도차익 15억 중 10억이 세금”…내년 6월 1일 전, 집 팔 때 따져야 할 3가지 [잘살아보세]",
+          "url": "https://n.news.naver.com/article/022/0004186166",
+          "oid": "022",
+          "aid": "0004186166"
+        }
+      ],
+      "count": 6
+    },
+    "조선일보": {
+      "oid": "023",
+      "url": "https://media.naver.com/press/023",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
+          "url": "https://n.news.naver.com/article/023/0004017859",
+          "oid": "023",
+          "aid": "0004017859"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "연말 덮친 폭설 끝나지만...내일 영하 12도 추위 계속",
+          "url": "https://n.news.naver.com/article/023/0004017874",
+          "oid": "023",
+          "aid": "0004017874"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "정용진 회장 “승계자 아닌 창업자 자세로 일하겠다...주주 친화 기업 거듭날 것”",
+          "url": "https://n.news.naver.com/article/023/0004017884",
+          "oid": "023",
+          "aid": "0004017884"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
+          "url": "https://n.news.naver.com/article/023/0004017832",
+          "oid": "023",
+          "aid": "0004017832"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "“아이돌 같다” 열광에 신상털이까지… 학생총회에 쏠린 온라인 여론",
+          "url": "https://n.news.naver.com/article/023/0004017851",
+          "oid": "023",
+          "aid": "0004017851"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "李, 野의 ‘독재’ 비판에 “교통신호도 권한… 어떻게 단어 의미로 시비 거나”",
+          "url": "https://n.news.naver.com/article/023/0004017857",
+          "oid": "023",
+          "aid": "0004017857"
+        }
+      ],
+      "count": 6
+    },
+    "중앙일보": {
+      "oid": "025",
+      "url": "https://media.naver.com/press/025",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "“충격을 주러 왔다”…조선소 들이닥친 美 해군 소장, 무슨 일 [밀리터리 브리핑]",
+          "url": "https://n.news.naver.com/article/025/0003575513",
+          "oid": "025",
+          "aid": "0003575513"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김민석 “탄핵기각, 내 거취 연결 안돼”…당내 “당론 이끈게 대표”",
+          "url": "https://n.news.naver.com/article/025/0003575584",
+          "oid": "025",
+          "aid": "0003575584"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "李지지율 31.6%, 5주만에 반등…민주 31.7% 국힘 45.7% [리얼미터]",
+          "url": "https://n.news.naver.com/article/025/0003575557",
+          "oid": "025",
+          "aid": "0003575557"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "코딩 못하는 한국女, AI팀장 됐다…구글이 귀하게 본 능력",
+          "url": "https://n.news.naver.com/article/025/0003575508",
+          "oid": "025",
+          "aid": "0003575508"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "뇌졸중 쓰러진 ‘사생결단’ 그 배우…회복 가른 ‘3개월 법칙’",
+          "url": "https://n.news.naver.com/article/025/0003575507",
+          "oid": "025",
+          "aid": "0003575507"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "“제 목소리 들리세요?”…긴박했던 미군 구조작전, 한국계 하사 덕 성공",
+          "url": "https://n.news.naver.com/article/025/0003575581",
+          "oid": "025",
+          "aid": "0003575581"
+        }
+      ],
+      "count": 6
+    },
+    "한겨레": {
+      "oid": "028",
+      "url": "https://media.naver.com/press/028",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
+          "url": "https://n.news.naver.com/article/028/0002838769",
+          "oid": "028",
+          "aid": "0002838769"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "‘시국선언’·‘대자보’ 청년에게 물었다, 삼권분립과 편가르기를",
+          "url": "https://n.news.naver.com/article/028/0002838754",
+          "oid": "028",
+          "aid": "0002838754"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
+          "url": "https://n.news.naver.com/article/028/0002838764",
+          "oid": "028",
+          "aid": "0002838764"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "조희대 쪽 “주 2~3회 심리 찬성하나, 목적이 다수 법관 증인 신문이라면 반대”",
+          "url": "https://n.news.naver.com/article/028/0002838786",
+          "oid": "028",
+          "aid": "0002838786"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "장나라, 200억 기부하고 또 선행…“좋은 집, 차 없이 베풀어”",
+          "url": "https://n.news.naver.com/article/028/0002838685",
+          "oid": "028",
+          "aid": "0002838685"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "김무성, 장동혁에게 ‘대사면’ 주문…“정치서 법적 다툼은 못난 짓”",
+          "url": "https://n.news.naver.com/article/028/0002838781",
+          "oid": "028",
+          "aid": "0002838781"
+        }
+      ],
+      "count": 6
+    },
+    "경향신문": {
+      "oid": "032",
+      "url": "https://media.naver.com/press/032",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "김민석, ‘조희대 탄핵소추 취소’ 주장 이언주·곽상언 징계 시사",
+          "url": "https://n.news.naver.com/article/032/0003491587",
+          "oid": "032",
+          "aid": "0003491587"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "안전조치 종료 이틀 만에···스토킹 피해 여성 흉기로 찌른 60대 검거",
+          "url": "https://n.news.naver.com/article/032/0003491605",
+          "oid": "032",
+          "aid": "0003491605"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "대전서 50만원 쓰면 5만5000원 돌려받는다···온통대전 캐시백 ‘최대 16%’",
+          "url": "https://n.news.naver.com/article/032/0003491592",
+          "oid": "032",
+          "aid": "0003491592"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "매출 8000억원 일본 안경 브랜드는 왜 지방 중소도시로 갔을까",
+          "url": "https://n.news.naver.com/article/032/0003491555",
+          "oid": "032",
+          "aid": "0003491555"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "“나 이제 어떻게 살라고”···‘성탄절 비극’ 장흥 세 남매 발인, 눈물 속 마지막 인사",
+          "url": "https://n.news.naver.com/article/032/0003491579",
+          "oid": "032",
+          "aid": "0003491579"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "‘내가 늙크크?’ 싶은 순간이 와도 괜찮아···당신이 건강하게 나이 들고 있다는 5가지 신호",
+          "url": "https://n.news.naver.com/article/032/0003491403",
+          "oid": "032",
+          "aid": "0003491403"
+        }
+      ],
+      "count": 6
+    },
+    "서울신문": {
+      "oid": "081",
+      "url": "https://media.naver.com/press/081",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "비트코인 만들고 사라졌다…“67조원 움직이면 가격 폭락” 전망",
+          "url": "https://n.news.naver.com/article/081/0003712683",
+          "oid": "081",
+          "aid": "0003712683"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "익산서 60대가 女 흉기로 찌르고 도주…긴급체포",
+          "url": "https://n.news.naver.com/article/081/0003712732",
+          "oid": "081",
+          "aid": "0003712732"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "버터·설탕 대신 ‘이것’ 넣었더니…혈관 건강에 놀라운 변화가 [헬스픽]",
+          "url": "https://n.news.naver.com/article/081/0003712735",
+          "oid": "081",
+          "aid": "0003712735"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "“하느님이 주신 몸매 보여주겠다” 치마 ‘번쩍’ 들어 올린 女…난동 부리다 결국 [월드픽]",
+          "url": "https://n.news.naver.com/article/081/0003712680",
+          "oid": "081",
+          "aid": "0003712680"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "[포착] 푸틴, 최초로 ‘섞어 쏘기’에 당했다…우크라, 자체 미사일 4종 혼용 공격 [영상]",
+          "url": "https://n.news.naver.com/article/081/0003712751",
+          "oid": "081",
+          "aid": "0003712751"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "李대통령 지지율 31.6%…민주 31.7%·국힘 45.7% ‘오차 밖’ [리얼미터]",
+          "url": "https://n.news.naver.com/article/081/0003712694",
+          "oid": "081",
+          "aid": "0003712694"
+        }
+      ],
+      "count": 6
+    },
+    "한국일보": {
+      "oid": "469",
+      "url": "https://media.naver.com/press/469",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "이 대통령 \"국힘, 정당한 국정수행을 독재라 비난… 반성부터 하길\"",
+          "url": "https://n.news.naver.com/article/469/0000973906",
+          "oid": "469",
+          "aid": "0000973906"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "문희상 \"한준호 임명은 국민 뜻 거역한 일… DJ·노무현은 통합 택했다\" [원로 고언]",
+          "url": "https://n.news.naver.com/article/469/0000973901",
+          "oid": "469",
+          "aid": "0000973901"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "공공기관 이전 통했나… 이 대통령 지지율 5주 만에 반등해 31.6% [리얼미터]",
+          "url": "https://n.news.naver.com/article/469/0000973910",
+          "oid": "469",
+          "aid": "0000973910"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "김포 70대 남성, 자택 우물에 빠져 숨져… 경찰, 사망 경위 조사",
+          "url": "https://n.news.naver.com/article/469/0000973916",
+          "oid": "469",
+          "aid": "0000973916"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "구원투수에서 선거 패인으로… 여의도 떠난 박지현, 책방 주인 된 사연",
+          "url": "https://n.news.naver.com/article/469/0000973899",
+          "oid": "469",
+          "aid": "0000973899"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "치매 요양비 4억…어머니 집 팔려고 했는데 자녀 마음대로 못 판다 [중·꺾·마+: 중년 꺾이지 않는 마음]",
+          "url": "https://n.news.naver.com/article/469/0000973878",
+          "oid": "469",
+          "aid": "0000973878"
+        }
+      ],
+      "count": 6
+    },
+    "머니투데이": {
+      "oid": "008",
+      "url": "https://media.naver.com/press/008",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"남편은 서울, 아내는 세종…집은 어쩌나\" 공공기관 이전에 부동산 들썩",
+          "url": "https://n.news.naver.com/article/008/0005460610",
+          "oid": "008",
+          "aid": "0005460610"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "\"집 팔지도 않았는데 2억 내라고?\"…재초환에 서울시도 나섰다",
+          "url": "https://n.news.naver.com/article/008/0005460722",
+          "oid": "008",
+          "aid": "0005460722"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "화사, 30분 공연에 4억 받았나...젠슨 황이 좋아해서? 섭외한 대만 기업 [IT썰]",
+          "url": "https://n.news.naver.com/article/008/0005460640",
+          "oid": "008",
+          "aid": "0005460640"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "베트남 여성에 '나쁜 손' 헌팅한 문신남…한국말로 \"나 일본인\"",
+          "url": "https://n.news.naver.com/article/008/0005460601",
+          "oid": "008",
+          "aid": "0005460601"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"요즘 애들 왜 이렇게 커?\" 男평균 키 174㎝...유전자 아닌 '이것' 때문",
+          "url": "https://n.news.naver.com/article/008/0005460704",
+          "oid": "008",
+          "aid": "0005460704"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "李대통령 지지율 31.6% 5주 만에 반등…국힘 45.7% 또 최고치·민주 31.7%",
+          "url": "https://n.news.naver.com/article/008/0005460628",
+          "oid": "008",
+          "aid": "0005460628"
+        }
+      ],
+      "count": 6
+    },
+    "매일경제": {
+      "oid": "009",
+      "url": "https://media.naver.com/press/009",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "“윤어게인은 나가달라”…대학생들이 그토록 외친 이유 [기자24시]",
+          "url": "https://n.news.naver.com/article/009/0005783456",
+          "oid": "009",
+          "aid": "0005783456"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[단독] 신한은행 성과급 520%+α 역대최대…170%P 뛰었다",
+          "url": "https://n.news.naver.com/article/009/0005783433",
+          "oid": "009",
+          "aid": "0005783433"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[단독] 상폐 위기 몰린 개미 3100명…중수청, 첫 분식회계 압수수색",
+          "url": "https://n.news.naver.com/article/009/0005783483",
+          "oid": "009",
+          "aid": "0005783483"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "“출근시간 지키기, 학교서 안배웠는데요”…Z세대 신입 61%의 변명",
+          "url": "https://n.news.naver.com/article/009/0005783495",
+          "oid": "009",
+          "aid": "0005783495"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "여직원 옷 갈아입는 것 보겠다고…탈의실서 몰카 촬영한 40대 식당 직원",
+          "url": "https://n.news.naver.com/article/009/0005783417",
+          "oid": "009",
+          "aid": "0005783417"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "“낼모레 공연인데 갑자기 호텔 취소?”…숙박업 바가지에 ‘2배 배상’ 철퇴",
+          "url": "https://n.news.naver.com/article/009/0005783466",
+          "oid": "009",
+          "aid": "0005783466"
+        }
+      ],
+      "count": 6
+    },
+    "서울경제": {
+      "oid": "011",
+      "url": "https://media.naver.com/press/011",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "상한가→15% 급락→또 상한가…트럼프 입에 널뛰는 희토류株 [이런국장 저런주식]",
+          "url": "https://n.news.naver.com/article/011/0004697045",
+          "oid": "011",
+          "aid": "0004697045"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "“엔비디아·반도체만 있는 게 아냐”…월가가 콕 집은 내년 주도주는 바로",
+          "url": "https://n.news.naver.com/article/011/0004697085",
+          "oid": "011",
+          "aid": "0004697085"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "캐리어 끌고 우르르 몰려가고 있다…“싸고 좋다” 요즘 한국인이 점령했다는 상하이",
+          "url": "https://n.news.naver.com/article/011/0004696949",
+          "oid": "011",
+          "aid": "0004696949"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "음식 데우려고 돌렸는데 ‘세균 폭탄’ 터진다…평소 무심코 방치했던 ‘이것’ [헬시타임]",
+          "url": "https://n.news.naver.com/article/011/0004697073",
+          "oid": "011",
+          "aid": "0004697073"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "‘김민석 친형’ 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장…“한·미 극우 합작”",
+          "url": "https://n.news.naver.com/article/011/0004697088",
+          "oid": "011",
+          "aid": "0004697088"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "李 대통령 “일을 하고 싶다”…절실한 ‘설득의 정치’[송종호의 국정쏙쏙]",
+          "url": "https://n.news.naver.com/article/011/0004696980",
+          "oid": "011",
+          "aid": "0004696980"
+        }
+      ],
+      "count": 6
+    },
+    "파이낸셜뉴스": {
+      "oid": "014",
+      "url": "https://media.naver.com/press/014",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"1억 벌고, 9100만원 잃었어요\"…천국과 지옥 오간 한국 개미들, 외신도 조명",
+          "url": "https://n.news.naver.com/article/014/0005625135",
+          "oid": "014",
+          "aid": "0005625135"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "\"더 비싸게 팔려고 캔슬?\"…숙박업체, 일방 취소 시 숙박비 2배 물린다",
+          "url": "https://n.news.naver.com/article/014/0005625246",
+          "oid": "014",
+          "aid": "0005625246"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "\"남은 카다이프 36kg, 쓰레기통으로\"…두쫀쿠가 남긴 혹독한 청구서 [2026년을 살아낸 사람들①]",
+          "url": "https://n.news.naver.com/article/014/0005625123",
+          "oid": "014",
+          "aid": "0005625123"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "\"통장에 5억? 13년이면 다 쓴다\"...제발 자식한테 '돈 주지 말라'는 전문가",
+          "url": "https://n.news.naver.com/article/014/0005625169",
+          "oid": "014",
+          "aid": "0005625169"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "曺 측 \"증인신문보다 법리 판단 먼저\"…오늘 헌재에 추가 의견서 [초유의 대법원장 탄핵]",
+          "url": "https://n.news.naver.com/article/014/0005625210",
+          "oid": "014",
+          "aid": "0005625210"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "\"고무 씹던 조선 놈?\" 83엔 쥔 단벌 신사…껌 한 통으로 555m 쌓아 올렸다 [기업인X파일]",
+          "url": "https://n.news.naver.com/article/014/0005625112",
+          "oid": "014",
+          "aid": "0005625112"
+        }
+      ],
+      "count": 6
+    },
+    "한국경제": {
+      "oid": "015",
+      "url": "https://media.naver.com/press/015",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "반도체 팔아 떼돈 벌어도 '한숨'…한국과 닮아도 너무 닮았다 [테크로그]",
+          "url": "https://n.news.naver.com/article/015/0005370304",
+          "oid": "015",
+          "aid": "0005370304"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "한물간 '아재 취미'인 줄 알았는데…요즘 2030 사이 '열풍' [슬기로운 뷰티생활]",
+          "url": "https://n.news.naver.com/article/015/0005370286",
+          "oid": "015",
+          "aid": "0005370286"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "월급 400만원에 놀면서 일한다더니…여권부터 빼앗겼다 [판결문 속의 세상]",
+          "url": "https://n.news.naver.com/article/015/0005370248",
+          "oid": "015",
+          "aid": "0005370248"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "자고 일어나면 돈 복사…일주일 만에 20% 뛰었다  [한경우의 돈 되는 데이터]",
+          "url": "https://n.news.naver.com/article/015/0005370303",
+          "oid": "015",
+          "aid": "0005370303"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "백화점은 1조 잭팟, 홈플러스는 셧다운…유통가 뒤흔든 1년 [정지은의 유통킥]",
+          "url": "https://n.news.naver.com/article/015/0005370293",
+          "oid": "015",
+          "aid": "0005370293"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "치킨집 줄줄이 문 닫는다는데…교촌 점주들 웃는 이유 [권용훈의 트렌드워치]",
+          "url": "https://n.news.naver.com/article/015/0005370271",
+          "oid": "015",
+          "aid": "0005370271"
+        }
+      ],
+      "count": 6
+    },
+    "헤럴드경제": {
+      "oid": "016",
+      "url": "https://media.naver.com/press/016",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "오세훈 “보유세·양도세에 재초환까지 내면 이중과세” [부동산360]",
+          "url": "https://n.news.naver.com/article/016/0002742183",
+          "oid": "016",
+          "aid": "0002742183"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "“3월 파면” vs “즉각 각하”…조희대 탄핵심판 준비기일 D-1, 양측 변론전략은?[세상&]",
+          "url": "https://n.news.naver.com/article/016/0002742195",
+          "oid": "016",
+          "aid": "0002742195"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "“특공 당첨됐는데 또 된다고?” 아이 더 낳으면 청약 기회 한 번 더 [부동산360]",
+          "url": "https://n.news.naver.com/article/016/0002742212",
+          "oid": "016",
+          "aid": "0002742212"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "‘아빠가 너희를 성폭행했어’ 세 자매 세뇌한 전직 검찰 수사관…무죄 확정에도 파면 무효 아니다 [세상&]",
+          "url": "https://n.news.naver.com/article/016/0002742045",
+          "oid": "016",
+          "aid": "0002742045"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "김민석 “조희대 탄핵 기각돼도 대표 거취와 연결할 사안 아냐”",
+          "url": "https://n.news.naver.com/article/016/0002742079",
+          "oid": "016",
+          "aid": "0002742079"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "女범죄자 또 신상공개되나…“30대 약사, 약혼남 100번 넘게 찔러 살해” 극악 범행에 유족들 신상공개 촉구",
+          "url": "https://n.news.naver.com/article/016/0002742001",
+          "oid": "016",
+          "aid": "0002742001"
+        }
+      ],
+      "count": 6
+    },
+    "이데일리": {
+      "oid": "018",
+      "url": "https://media.naver.com/press/018",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "월급 350만원인데 은퇴하면 月520만원?…“세 가지만 하면 됩니다”",
+          "url": "https://n.news.naver.com/article/018/0006431508",
+          "oid": "018",
+          "aid": "0006431508"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
+          "url": "https://n.news.naver.com/article/018/0006431430",
+          "oid": "018",
+          "aid": "0006431430"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "1억 넘게 불어난 계좌가 ‘-9100만원’…외신이 조명한 한국 개미들",
+          "url": "https://n.news.naver.com/article/018/0006431311",
+          "oid": "018",
+          "aid": "0006431311"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "70대보다 국힘 더 지지하는 2030…李 ‘집권연합’ 흔들",
+          "url": "https://n.news.naver.com/article/018/0006431531",
+          "oid": "018",
+          "aid": "0006431531"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
+          "url": "https://n.news.naver.com/article/018/0006431319",
+          "oid": "018",
+          "aid": "0006431319"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "박지원 \"대통령 탄핵 언급하면 '헌재까지 지배' 얘기 나올것\"",
+          "url": "https://n.news.naver.com/article/018/0006431474",
+          "oid": "018",
+          "aid": "0006431474"
+        }
+      ],
+      "count": 6
+    },
+    "아시아경제": {
+      "oid": "277",
+      "url": "https://media.naver.com/press/277",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"보일러 얼마 틀지도 않았는데 50만원\" 고지서에 화들짝…외출모드 잘못 썼다간",
+          "url": "https://n.news.naver.com/article/277/0005861317",
+          "oid": "277",
+          "aid": "0005861317"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "\"이상하다, 한국에서는 대체 왜?\"…7000곳 문 닫은 한식당 조명한 BBC",
+          "url": "https://n.news.naver.com/article/277/0005861369",
+          "oid": "277",
+          "aid": "0005861369"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "\"월 380만원 주방 일자리라더니\"…공포의 현실 맞닥뜨린 청년들, '발칵' 뒤집힌 아르헨",
+          "url": "https://n.news.naver.com/article/277/0005861356",
+          "oid": "277",
+          "aid": "0005861356"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "장동혁 '독재 선언' 비판에 李대통령 \"국민의힘, 독재 말하기 전 반성부터\"",
+          "url": "https://n.news.naver.com/article/277/0005861266",
+          "oid": "277",
+          "aid": "0005861266"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "크리스마스 이브에 길거리서 숨진 채 발견된 인플루언서…'최악' 살인율 남아공 조명",
+          "url": "https://n.news.naver.com/article/277/0005861308",
+          "oid": "277",
+          "aid": "0005861308"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "먹다 남긴 치킨, 다음날도 먹었는데…\"절대 안돼\" 의사들 섬뜩 경고, 왜",
+          "url": "https://n.news.naver.com/article/277/0005861390",
+          "oid": "277",
+          "aid": "0005861390"
+        }
+      ],
+      "count": 6
+    },
+    "조선비즈": {
+      "oid": "366",
+      "url": "https://media.naver.com/press/366",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "‘메이드 인 재팬’ 줄어드는 일본차… 해외 생산차 판매 차종 2배로",
+          "url": "https://n.news.naver.com/article/366/0001214308",
+          "oid": "366",
+          "aid": "0001214308"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "AI 투자·방위비 확대에… 올해 세계 주식·채권 발행액 15조달러 돌파",
+          "url": "https://n.news.naver.com/article/366/0001214309",
+          "oid": "366",
+          "aid": "0001214309"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[단독] CJ대한통운, 5년 만에 ‘종로시대’ 끝낸다… 내년 CJ제일제당센터로 이전",
+          "url": "https://n.news.naver.com/article/366/0001214295",
+          "oid": "366",
+          "aid": "0001214295"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "정부, 국제선 지속가능항공유 의무 혼합비율 3%로 확정",
+          "url": "https://n.news.naver.com/article/366/0001214296",
+          "oid": "366",
+          "aid": "0001214296"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "김민석 친형, 조희대 탄핵 규탄 대학생들에 ‘한미 극우 합작설’… 정용진까지 거론",
+          "url": "https://n.news.naver.com/article/366/0001214260",
+          "oid": "366",
+          "aid": "0001214260"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "사무실 꽉 찬 여의도… 음식점 매출은 108억원 줄었다",
+          "url": "https://n.news.naver.com/article/366/0001214197",
+          "oid": "366",
+          "aid": "0001214197"
+        }
+      ],
+      "count": 6
+    },
+    "연합뉴스": {
+      "oid": "001",
+      "url": "https://media.naver.com/press/001",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "'탄핵규탄' 결의 26개 대학으로…정족수 미달에 무산도 속출",
+          "url": "https://n.news.naver.com/article/001/0016522663",
+          "oid": "001",
+          "aid": "0016522663"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "대규모 공연 앞두고 숙박 예약 일방 취소하면 요금 2배 물어줘야",
+          "url": "https://n.news.naver.com/article/001/0016522722",
+          "oid": "001",
+          "aid": "0016522722"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "李대통령 \"국민의힘, 독재 말하기 전 불법계엄 반성해야\"(종합)",
+          "url": "https://n.news.naver.com/article/001/0016522396",
+          "oid": "001",
+          "aid": "0016522396"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "긴박했던 미군의 한국인 선원 구조작전…한국계 하사 덕 성공",
+          "url": "https://n.news.naver.com/article/001/0016522369",
+          "oid": "001",
+          "aid": "0016522369"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "[삶] \"여직원은 하루에 30번 욕설 들어요…남직원은 안 듣는다는데\"",
+          "url": "https://n.news.naver.com/article/001/0016522275",
+          "oid": "001",
+          "aid": "0016522275"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "李대통령 지지율 31.6%…5주 만에 반등하며 30%선 회복[리얼미터](종합)",
+          "url": "https://n.news.naver.com/article/001/0016522579",
+          "oid": "001",
+          "aid": "0016522579"
+        }
+      ],
+      "count": 6
+    },
+    "뉴시스": {
+      "oid": "003",
+      "url": "https://media.naver.com/press/003",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"엄마 아빠 두고 어딜 가\"…삼남매 떠나보낸 부모의 절규",
+          "url": "https://n.news.naver.com/article/003/0014408739",
+          "oid": "003",
+          "aid": "0014408739"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "이 대통령 \"'권한은 강제하는 힘'이 독재선언이라 주장…공당이 단어 의미갖고 시비\"",
+          "url": "https://n.news.naver.com/article/003/0014408755",
+          "oid": "003",
+          "aid": "0014408755"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "식당 폐업으로 실직한 60대…AI 면접 지원받아 공공기관 정규직 취업",
+          "url": "https://n.news.naver.com/article/003/0014408879",
+          "oid": "003",
+          "aid": "0014408879"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "\"집에서 쓰는 한국어 덕분에\"…알래스카서 韓선원 구조한 美하사",
+          "url": "https://n.news.naver.com/article/003/0014409220",
+          "oid": "003",
+          "aid": "0014409220"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "연휴 폭설 피해 속출…축사 무너지고 뱃길 끊겨(전국종합)",
+          "url": "https://n.news.naver.com/article/003/0014409259",
+          "oid": "003",
+          "aid": "0014409259"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "'떠다니는 기지' 美함정, 쿠바 앞 32㎞까지…공중급유기도 전진배치",
+          "url": "https://n.news.naver.com/article/003/0014409299",
+          "oid": "003",
+          "aid": "0014409299"
+        }
+      ],
+      "count": 6
+    },
+    "뉴스1": {
+      "oid": "421",
+      "url": "https://media.naver.com/press/421",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "'대법원장 탄핵 규탄' 확산…오늘에만 41개대 학생총회(종합)",
+          "url": "https://n.news.naver.com/article/421/0009367404",
+          "oid": "421",
+          "aid": "0009367404"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "이 대통령, 야 '독재' 비판에 \"모르고 흥분했나, 알면서 선동하나\"(종합)",
+          "url": "https://n.news.naver.com/article/421/0009366991",
+          "oid": "421",
+          "aid": "0009366991"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "김민석, '조희대 탄핵 기각시 사퇴론' 일축…\"대표 거취 사안 아냐\"",
+          "url": "https://n.news.naver.com/article/421/0009367094",
+          "oid": "421",
+          "aid": "0009367094"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "예보·한은 등 6개 노조, 31일 광화문서 '강제이전 규탄' 결의대회",
+          "url": "https://n.news.naver.com/article/421/0009367187",
+          "oid": "421",
+          "aid": "0009367187"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "장흥 삼남매 떠난 자리 지키던 반려견…화재 이틀 만에 구조",
+          "url": "https://n.news.naver.com/article/421/0009367572",
+          "oid": "421",
+          "aid": "0009367572"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "조작기소 특검 파견에 경찰 내부 불만 속출…\"무작위 추첨 강제 차출\"",
+          "url": "https://n.news.naver.com/article/421/0009367565",
+          "oid": "421",
+          "aid": "0009367565"
+        }
+      ],
+      "count": 6
+    },
+    "YTN": {
+      "oid": "052",
+      "url": "https://media.naver.com/press/052",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] 이 대통령, 한준호 행안부 장관 임명장 수여",
+          "url": "https://n.news.naver.com/article/052/0002452764",
+          "oid": "052",
+          "aid": "0002452764"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "조희대 탄핵심판 준비기일 D-1...오후 재판관 회의",
+          "url": "https://n.news.naver.com/article/052/0002452686",
+          "oid": "052",
+          "aid": "0002452686"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "이 대통령 '권한' 발언 파장...야권 \"독재 선언\" 반발",
+          "url": "https://n.news.naver.com/article/052/0002452598",
+          "oid": "052",
+          "aid": "0002452598"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "하프 뛰고 풀코스 완주 자랑한 한국 인플루언서...\"국제적 망신\" [앵커리포트]",
+          "url": "https://n.news.naver.com/article/052/0002452642",
+          "oid": "052",
+          "aid": "0002452642"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\"",
+          "url": "https://n.news.naver.com/article/052/0002452740",
+          "oid": "052",
+          "aid": "0002452740"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "마두로 다음은 쿠바?...미국과 쿠바의 67년 악연 [앵커리포트]",
+          "url": "https://n.news.naver.com/article/052/0002452643",
+          "oid": "052",
+          "aid": "0002452643"
+        }
+      ],
+      "count": 6
+    },
+    "SBS": {
+      "oid": "055",
+      "url": "https://media.naver.com/press/055",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "국민의힘, 이 대통령 겨냥 \"사익 위한 권한 남용이야말로 독재\"",
+          "url": "https://n.news.naver.com/article/055/0001413576",
+          "oid": "055",
+          "aid": "0001413576"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "혁신당, '조희대 탄핵 취소요구' 곽상언에 \"동료 의원·국회 모욕\"",
+          "url": "https://n.news.naver.com/article/055/0001413580",
+          "oid": "055",
+          "aid": "0001413580"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "'접근 금지' 명령 어기고…신도 찾아가 흉기로 찌른 무속인",
+          "url": "https://n.news.naver.com/article/055/0001413575",
+          "oid": "055",
+          "aid": "0001413575"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "\"의붓딸과 합의했다\" 선처 호소에도…성폭행 계부 실형",
+          "url": "https://n.news.naver.com/article/055/0001413543",
+          "oid": "055",
+          "aid": "0001413543"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"5m 우물에 사람 빠졌다\"…70대 거주자 숨진 채 발견",
+          "url": "https://n.news.naver.com/article/055/0001413539",
+          "oid": "055",
+          "aid": "0001413539"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 01:05",
+          "url": "https://n.news.naver.com/article/055/0001413521",
+          "oid": "055",
+          "aid": "0001413521"
+        }
+      ],
+      "count": 6
+    },
+    "KBS": {
+      "oid": "056",
+      "url": "https://media.naver.com/press/056",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "말 바꾼 트럼프 “칩 통제법 서명 않을 것”…발효는 허용?",
+          "url": "https://n.news.naver.com/article/056/0012321151",
+          "oid": "056",
+          "aid": "0012321151"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "이 대통령 “국민의힘, 독재 비난하기 전에 불법계엄 반성해야”",
+          "url": "https://n.news.naver.com/article/056/0012321102",
+          "oid": "056",
+          "aid": "0012321102"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "계절근로자 데려오려다…경주시 공무원 캄보디아서 구금",
+          "url": "https://n.news.naver.com/article/056/0012321169",
+          "oid": "056",
+          "aid": "0012321169"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "“혹시 우리 부모님도?”…노령연금 안 찾아가면 0원 됩니다 [잇슈 머니]",
+          "url": "https://n.news.naver.com/article/056/0012321029",
+          "oid": "056",
+          "aid": "0012321029"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "“긴박했던 미군의 한국인 선원 구조작전…한국계 하사 덕 성공”",
+          "url": "https://n.news.naver.com/article/056/0012321083",
+          "oid": "056",
+          "aid": "0012321083"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 00:40",
+          "url": "https://n.news.naver.com/article/056/0012321219",
+          "oid": "056",
+          "aid": "0012321219"
+        }
+      ],
+      "count": 6
+    },
+    "MBN": {
+      "oid": "057",
+      "url": "https://media.naver.com/press/057",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "이 대통령 지지율 31.6%…5주 만에 반등 [리얼미터]",
+          "url": "https://n.news.naver.com/article/057/0001984447",
+          "oid": "057",
+          "aid": "0001984447"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "박지원 \"반대했더라도 당론 따르는 게 원칙\"…이언주·곽상언 직격",
+          "url": "https://n.news.naver.com/article/057/0001984486",
+          "oid": "057",
+          "aid": "0001984486"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "작업자 2명 앗아간 평택 창고 붕괴…경찰, 본사 등 압수수색",
+          "url": "https://n.news.naver.com/article/057/0001984474",
+          "oid": "057",
+          "aid": "0001984474"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "미성년  의붓딸 성폭행하고 \"합의했다\"…40대 계부 실형",
+          "url": "https://n.news.naver.com/article/057/0001984472",
+          "oid": "057",
+          "aid": "0001984472"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "근무 시간 카페서 공부하고 수당 챙긴 공무원…법원 \"해임 정당\"",
+          "url": "https://n.news.naver.com/article/057/0001984462",
+          "oid": "057",
+          "aid": "0001984462"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해\"",
+          "url": "https://n.news.naver.com/article/057/0001984429",
+          "oid": "057",
+          "aid": "0001984429"
+        }
+      ],
+      "count": 6
+    },
+    "MBC": {
+      "oid": "214",
+      "url": "https://media.naver.com/press/214",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "이 대통령 \"국민의힘, 독재 말하기 전에 반성부터 하시라\"",
+          "url": "https://n.news.naver.com/article/214/0001544742",
+          "oid": "214",
+          "aid": "0001544742"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "혁신당, 탄핵취소 주장 곽상언에 \"동료 의원·국회 모욕\"",
+          "url": "https://n.news.naver.com/article/214/0001544788",
+          "oid": "214",
+          "aid": "0001544788"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "'한준호 재고 건의 왜 안 했나?' 김민석 \"용혜인과 판단 기준 달라\"",
+          "url": "https://n.news.naver.com/article/214/0001544770",
+          "oid": "214",
+          "aid": "0001544770"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "숙박 일방 취소하면 200% 배상‥고속열차 2시간 늦으면 전액 배상",
+          "url": "https://n.news.naver.com/article/214/0001544776",
+          "oid": "214",
+          "aid": "0001544776"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "유승민 딸 유담 교수 임용 반발 확산‥인천대 학생총회서 논의",
+          "url": "https://n.news.naver.com/article/214/0001544721",
+          "oid": "214",
+          "aid": "0001544721"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 00:41",
+          "url": "https://n.news.naver.com/article/214/0001544720",
+          "oid": "214",
+          "aid": "0001544720"
+        }
+      ],
+      "count": 6
+    },
+    "연합뉴스TV": {
+      "oid": "422",
+      "url": "https://media.naver.com/press/422",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "[속보] 與, 최민희 후임 최고위원 보궐…\"내년 2월 21일까지 선출\"",
+          "url": "https://n.news.naver.com/article/422/0000940374",
+          "oid": "422",
+          "aid": "0000940374"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "방학에도 학생총회 잇따라…탄핵소추 논의 확산",
+          "url": "https://n.news.naver.com/article/422/0000940350",
+          "oid": "422",
+          "aid": "0000940350"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "김민석, 당내 '탄핵소추 취소' 요구에 \"징계까지 갈 사안일 수도\"",
+          "url": "https://n.news.naver.com/article/422/0000940316",
+          "oid": "422",
+          "aid": "0000940316"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "리얼미터 \"이 대통령 지지율 31.6%\"…최저치 찍고 5주 만에 반등",
+          "url": "https://n.news.naver.com/article/422/0000940318",
+          "oid": "422",
+          "aid": "0000940318"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "내린 눈 얼어 '빙판' 주의…올해 마지막 날 눈비",
+          "url": "https://n.news.naver.com/article/422/0000940347",
+          "oid": "422",
+          "aid": "0000940347"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 02:00",
+          "url": "https://n.news.naver.com/article/422/0000940348",
+          "oid": "422",
+          "aid": "0000940348"
+        }
+      ],
+      "count": 6
+    },
+    "JTBC": {
+      "oid": "437",
+      "url": "https://media.naver.com/press/437",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "\"대학생 방향성 잘못\" vs \"청심이 천심\"...역사 강사들의 엇갈린 평가",
+          "url": "https://n.news.naver.com/article/437/0000527625",
+          "oid": "437",
+          "aid": "0000527625"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "친명계 메시지 '김어준식 논리 복붙'?…\"조국 사태 이후 온도 차 큰 사안\"",
+          "url": "https://n.news.naver.com/article/437/0000527618",
+          "oid": "437",
+          "aid": "0000527618"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "눈 30㎝ 넘게 내렸는데…4살 손녀 태운 채 만취 역주행한 60대",
+          "url": "https://n.news.naver.com/article/437/0000527623",
+          "oid": "437",
+          "aid": "0000527623"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "한밤중 김포 주택 5m 우물 속 숨진 채 발견된 70대…경찰 수사",
+          "url": "https://n.news.naver.com/article/437/0000527611",
+          "oid": "437",
+          "aid": "0000527611"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "'영하 32도' 얼어붙은 홋카이도…\"춥다기보다 아플 정도\" [소셜픽]",
+          "url": "https://n.news.naver.com/article/437/0000527593",
+          "oid": "437",
+          "aid": "0000527593"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 00:52",
+          "url": "https://n.news.naver.com/article/437/0000527627",
+          "oid": "437",
+          "aid": "0000527627"
+        }
+      ],
+      "count": 6
+    },
+    "TV조선": {
+      "oid": "448",
+      "url": "https://media.naver.com/press/448",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "李 \"한국은행 세금으로 운영\" 발언 논란…한은 \"자체 수익으로 운영\"",
+          "url": "https://n.news.naver.com/article/448/0000660092",
+          "oid": "448",
+          "aid": "0000660092"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "노종면 \"李 파기환송 당시 당내서 고법판사 탄핵해 손발 묶자는 얘기도\"",
+          "url": "https://n.news.naver.com/article/448/0000660096",
+          "oid": "448",
+          "aid": "0000660096"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "[단독] 국방연구원 앞에 늘어선 근조화환…\"임직원 삶의 명복을 빕니다\"",
+          "url": "https://n.news.naver.com/article/448/0000660057",
+          "oid": "448",
+          "aid": "0000660057"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "백해룡, 故 이선균 3주기에 고백…\"견딜 수 없이 미안했다\"",
+          "url": "https://n.news.naver.com/article/448/0000660014",
+          "oid": "448",
+          "aid": "0000660014"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "\"인민여동생이야?\"…'국밥 선결제' 요구받던 아이유, 조롱영상까지",
+          "url": "https://n.news.naver.com/article/448/0000660087",
+          "oid": "448",
+          "aid": "0000660087"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "층간소음 매트까지 깔았는데…아랫집 노부부의 '반전 손편지'",
+          "url": "https://n.news.naver.com/article/448/0000660066",
+          "oid": "448",
+          "aid": "0000660066"
+        }
+      ],
+      "count": 6
+    },
+    "채널A": {
+      "oid": "449",
+      "url": "https://media.naver.com/press/449",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "이 대통령 “독재 말하기 전 반성부터 하라”…국민의힘에 반박",
+          "url": "https://n.news.naver.com/article/449/0000372079",
+          "oid": "449",
+          "aid": "0000372079"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "김민석에 “탄핵 기각되면 책임?” 묻자…“내 거취 연결할 사안 아냐” [자막뉴스]",
+          "url": "https://n.news.naver.com/article/449/0000372086",
+          "oid": "449",
+          "aid": "0000372086"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "박정하 “조기 전당대회론? 한두 분씩 공개 목소리 나온다는 게 의미” [정치시그널]",
+          "url": "https://n.news.naver.com/article/449/0000372087",
+          "oid": "449",
+          "aid": "0000372087"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "이 대통령 지지율 31.6%…5주 만에 2.3%p 반등 [자막뉴스]",
+          "url": "https://n.news.naver.com/article/449/0000372085",
+          "oid": "449",
+          "aid": "0000372085"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "노태악, 나흘 만에 재소환…‘예산 전용’ 묻자 고개만 절레절레",
+          "url": "https://n.news.naver.com/article/449/0000372083",
+          "oid": "449",
+          "aid": "0000372083"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "동영상 뉴스 재생시간 01:00",
+          "url": "https://n.news.naver.com/article/449/0000372078",
+          "oid": "449",
+          "aid": "0000372078"
+        }
+      ],
+      "count": 6
+    },
+    "프레시안": {
+      "oid": "002",
+      "url": "https://media.naver.com/press/002",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "'반대 0표' 대학 나왔다…오늘 하루 학생총회 41곳 최대",
+          "url": "https://n.news.naver.com/article/002/0002472244",
+          "oid": "002",
+          "aid": "0002472244"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "소녀들이 '마지막 수단'으로 찾아간 정신병동, 자해를 '배우는' 공간이었다[고통을 새기는 소녀들]",
+          "url": "https://n.news.naver.com/article/002/0002472222",
+          "oid": "002",
+          "aid": "0002472222"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "'삼전닉스 취업보다 의대가 좋다' 연고대 반도체 학과 60% 등록포기",
+          "url": "https://n.news.naver.com/article/002/0002472215",
+          "oid": "002",
+          "aid": "0002472215"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "[속보] 李대통령, 한은 노조위원장 저격…\"선비정신 제대로 발휘해달라\"",
+          "url": "https://n.news.naver.com/article/002/0002472203",
+          "oid": "002",
+          "aid": "0002472203"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "[속보] 당내 철회론에 다급해진 김민석, 당원들에 보낸 특별메시지엔…",
+          "url": "https://n.news.naver.com/article/002/0002472192",
+          "oid": "002",
+          "aid": "0002472192"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "[속보] 李대통령 지지율 31.6%…5주만에 반등해 20%대 탈출",
+          "url": "https://n.news.naver.com/article/002/0002472226",
+          "oid": "002",
+          "aid": "0002472226"
+        }
+      ],
+      "count": 6
+    },
+    "오마이뉴스": {
+      "oid": "047",
+      "url": "https://media.naver.com/press/047",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "지금 정치권·기성세대가 할 일은 '배후'를 캐는 게 아니다 [소셜 코리아]",
+          "url": "https://n.news.naver.com/article/047/0002540866",
+          "oid": "047",
+          "aid": "0002540866"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "장동혁 도보행진서 나온 \"한동훈 꼭 죽여\"... 멀어지는 단일대오",
+          "url": "https://n.news.naver.com/article/047/0002540840",
+          "oid": "047",
+          "aid": "0002540840"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "경주 공무원 캄보디아 구금 소식에, 교민들도 '분노'",
+          "url": "https://n.news.naver.com/article/047/0002540852",
+          "oid": "047",
+          "aid": "0002540852"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "욕설이 난무하는 '천천히 강렬하게'를 위한 변명",
+          "url": "https://n.news.naver.com/article/047/0002540860",
+          "oid": "047",
+          "aid": "0002540860"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "아파트 공터에서 아이와 썰매 타기, 기대 이상입니다",
+          "url": "https://n.news.naver.com/article/047/0002540858",
+          "oid": "047",
+          "aid": "0002540858"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "베스트셀러 1위 찍은 백 년 전 고전 <싯다르타>, 왜 지금 읽히나",
+          "url": "https://n.news.naver.com/article/047/0002540854",
+          "oid": "047",
+          "aid": "0002540854"
+        }
+      ],
+      "count": 6
+    },
+    "노컷뉴스": {
+      "oid": "079",
+      "url": "https://media.naver.com/press/079",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "李대통령, 국힘 '독재' 비판에 \"불법계엄 시도·비호나 반성하라\"",
+          "url": "https://n.news.naver.com/article/079/0004224269",
+          "oid": "079",
+          "aid": "0004224269"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "[단독] 방첩본부, '대국가전복' 업무 논란…軍 일각서 의구심",
+          "url": "https://n.news.naver.com/article/079/0004224257",
+          "oid": "079",
+          "aid": "0004224257"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "새해 첫 일출 오전 7시 26분 독도에서 가장 먼저 본다",
+          "url": "https://n.news.naver.com/article/079/0004224391",
+          "oid": "079",
+          "aid": "0004224391"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "\"재워줄게\" SNS로 미성년자 꾀어 성관계한 20대 체포",
+          "url": "https://n.news.naver.com/article/079/0004224361",
+          "oid": "079",
+          "aid": "0004224361"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "윤희석 \"국힘, 내년 봄 조기 전대 가능성 커…한동훈 복당이 분수령\"[뉴스연구소]",
+          "url": "https://n.news.naver.com/article/079/0004224347",
+          "oid": "079",
+          "aid": "0004224347"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "'상간 소송 패소' 가수 숙행, 1년 만에 SNS 재개…신곡 발표 예고",
+          "url": "https://n.news.naver.com/article/079/0004224271",
+          "oid": "079",
+          "aid": "0004224271"
+        }
+      ],
+      "count": 6
+    },
+    "데일리안": {
+      "oid": "119",
+      "url": "https://media.naver.com/press/119",
+      "news": [
+        {
+          "rank": 1,
+          "type": "headline",
+          "title": "'김민석 징계청원 심사' 시작…어떤 결론 나와도 민주당은 한숨 [정국 기상대]",
+          "url": "https://n.news.naver.com/article/119/0003171012",
+          "oid": "119",
+          "aid": "0003171012"
+        },
+        {
+          "rank": 2,
+          "type": "headline",
+          "title": "'대법원장 탄핵' 빠진 李대통령 폭풍 SNS에…한동훈 \"국민께 응답하라\"",
+          "url": "https://n.news.naver.com/article/119/0003171068",
+          "oid": "119",
+          "aid": "0003171068"
+        },
+        {
+          "rank": 3,
+          "type": "headline",
+          "title": "'시국선언' 대학생들, 국회서도 목소리 낸다…김장겸 \"쓴소리·제언 듣겠다\"",
+          "url": "https://n.news.naver.com/article/119/0003171156",
+          "oid": "119",
+          "aid": "0003171156"
+        },
+        {
+          "rank": 4,
+          "type": "headline",
+          "title": "3년 전 버팀목은 폰·가전, 지금은 반도체…이재용의 새해 숙제",
+          "url": "https://n.news.naver.com/article/119/0003171180",
+          "oid": "119",
+          "aid": "0003171180"
+        },
+        {
+          "rank": 5,
+          "type": "headline",
+          "title": "'술 그만 마시라 했다고…' 구리 교문동서 아내 흉기로 찌른 60대男",
+          "url": "https://n.news.naver.com/article/119/0003171036",
+          "oid": "119",
+          "aid": "0003171036"
+        },
+        {
+          "rank": 6,
+          "type": "headline",
+          "title": "세금 낼 돈 없다더니 집에는 명품 가방…악성 체납자 21명 덜미",
+          "url": "https://n.news.naver.com/article/119/0003171115",
+          "oid": "119",
+          "aid": "0003171115"
+        }
+      ],
+      "count": 6
+    }
+  },
+  "errors": {}
+}
